@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Details - Ethiopia House Rental</title>
+</head>
+<body>
+    <header>
+        <h1>Ethiopia House Rental</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="signin.html">Log In</a> |
+            <a href="register.html">Register</a> |
+            <a href="contact-us.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <a class="back-link" href="index.html">&larr; Back to houses</a>
+
+        <div class="house-detail">
+            <div class="house-gallery">
+                <img id="house-image" src="" alt="House for rent">
+            </div>
+
+            <div class="house-summary">
+                <p class="house-status">Verified listing</p>
+                <h2 id="house-title"></h2>
+                <p class="house-price"><strong id="house-price"></strong> / month</p>
+                <p id="house-location"></p>
+
+                <dl class="house-facts">
+                    <div><dt>Property type</dt><dd id="house-type"></dd></div>
+                    <div><dt>Bedrooms</dt><dd id="house-bedrooms"></dd></div>
+                    <div><dt>Bathrooms</dt><dd id="house-bathrooms"></dd></div>
+                    <div><dt>Area</dt><dd id="house-area"></dd></div>
+                </dl>
+
+                <h3>About this house</h3>
+                <p id="house-description"></p>
+
+                <h3>Features</h3>
+                <ul id="house-features" class="feature-list"></ul>
+            </div>
+        </div>
+
+        <section class="interest-form">
+            <h2>Interested in this house?</h2>
+            <p>Send a request or ask the owner a question before applying.</p>
+
+            <form action="tenant/requests.html" method="get">
+                <input type="hidden" id="request-house" name="house" value="">
+
+                
+
+                <p>
+                    <label for="full-name">Full name:</label><br>
+                    <input type="text" id="full-name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone number:</label><br>
+                    <input type="tel" id="phone" name="phone" required>
+                </p>
+
+                <p>
+                    <label for="move-date">Preferred move-in date:</label><br>
+                    <input type="date" id="move-date" name="move_date">
+                </p>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="5" required
+                              placeholder="Introduce yourself and ask your question or explain your application"></textarea>
+                </p>
+
+                <button type="submit">Send Request</button>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>
+            &copy; 2026 Ethiopia House Rental |
+            <a href="contact-us.html">Contact Us</a> |
+            <a href="term-use.html">Terms of Use</a>
+        </p>
+    </footer>
+
+    <script>
+        const listings = {
+            "1": {
+                title: "Modern Apartment in Bole",
+                location: "Bole, Addis Ababa",
+                type: "Apartment",
+                price: "12,000 ETB",
+                bedrooms: "2",
+                bathrooms: "2",
+                area: "110 m²",
+                image: "owner/HouseOwnerAssets/MyHouse1.png",
+                description: "A comfortable modern apartment close to shops, restaurants, schools, and public transport.",
+                features: ["Balcony", "Parking", "Water reserve tank", "24-hour security"]
+            },
+            "2": {
+                title: "Single Room in Mekanisa",
+                location: "Mekanisa, Addis Ababa",
+                type: "Single Room",
+                price: "25,000 ETB",
+                bedrooms: "1",
+                bathrooms: "1",
+                area: "70 m²",
+                image: "owner/HouseOwnerAssets/MyHouse2.png",
+                description: "A clean furnished room in a quiet residential area with easy access to the city.",
+                features: ["Furnished", "Shared kitchen", "Private bathroom", "Public transport nearby"]
+            },
+            "3": {
+                title: "Apartment in Piazza",
+                location: "Piazza, Addis Ababa",
+                type: "Apartment",
+                price: "60,000 ETB",
+                bedrooms: "3",
+                bathrooms: "3",
+                area: "210 m²",
+                image: "owner/HouseOwnerAssets/MyHouse3.png",
+                description: "A spacious family apartment in a central area with a large living room and modern finishes.",
+                features: ["Elevator", "Parking", "Large balcony", "Generator", "24-hour security"]
+            }
+        };
+
+        const listingId = new URLSearchParams(window.location.search).get("id") || "1";
+        const listing = listings[listingId] || listings["1"];
+
+        document.title = listing.title + " - Ethiopia House Rental";
+        document.getElementById("house-title").textContent = listing.title;
+        document.getElementById("house-location").textContent = listing.location;
+        document.getElementById("house-type").textContent = listing.type;
+        document.getElementById("house-price").textContent = listing.price;
+        document.getElementById("house-bedrooms").textContent = listing.bedrooms;
+        document.getElementById("house-bathrooms").textContent = listing.bathrooms;
+        document.getElementById("house-area").textContent = listing.area;
+        document.getElementById("house-description").textContent = listing.description;
+        document.getElementById("request-house").value = listing.title;
+
+        const image = document.getElementById("house-image");
+        image.src = listing.image;
+        image.alt = listing.title + " in " + listing.location;
+
+        const featureList = document.getElementById("house-features");
+        listing.features.forEach(function (feature) {
+            const item = document.createElement("li");
+            item.textContent = feature;
+            featureList.appendChild(item);
+        });
+    </script>
+</body>
+</html>
