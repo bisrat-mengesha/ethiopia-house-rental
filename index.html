@@ -21,8 +21,7 @@
     <main>
         <h2>Find a House to Rent</h2>
         <form>
-            <fieldset>
-                  <legend>Search and Filter</legend>
+            
 
                 <p>
                     <label>
@@ -57,6 +56,10 @@
                         Maximum price (ETB):
                         <input type="number" name="maxprice" min="0" step="500">
                     </label>
+                    <lable>
+                        Minimum price (ETB):
+                        <input type="number" name="minprice" min="0" step="500"/>
+                    </lable>
                 </p>
 
                 <p>
@@ -67,6 +70,8 @@
                             <option>Room</option>
                             <option>Apartment</option>
                             <option>House</option>
+                            <option value="compound">Compound house </option>
+                            <option value="villa">Villa</option>
                         </select>
                     </label>
                 </p>
@@ -85,7 +90,7 @@
                 </p>
 
                 <p><button type="submit">Search Houses</button></p>
-            </fieldset>
+          
         </form>
 
         <h2>Recently Added Houses</h2>
