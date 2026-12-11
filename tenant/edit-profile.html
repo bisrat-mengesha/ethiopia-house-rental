@@ -3,47 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edit Profile</title>
+    <title>Edit Profile - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-            <h1>Ethiopia House Rental </h1>
-        <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="dashboard.html">Dashboard</a></li>
-            <li><a href="requests.html">My Requests</a></li>
-                <li><a href="rental-agreement.html">Rental Agreement</a></li>
-            <li><a href="../signin.html">Sign Out</a></li>
-        </ul>
-        <hr>
-        <main>
-            <h2>Edit Profile</h2>
-            <form action="dashboard.html">
-                <label>Name:</label>
-                <input type="text" id="name" name="name" value="Abebe Kebede">
-                <br>
-                <label>Email:</label>
-                <input type="email" id="email" name="email" value="abebe.kebede@example.com">
-                <br>
-                <label>Phone:</label>
-                <input type="tel" id="phone" name="phone" value="+251 912 345 678">
-                <br>
-                <input type="file" id="photo" name="photo">
-                <br>
-                <input type="submit" value="Update Profile">
-                <br>
-                <br>
-                <a href="change-password.html">Change Password</a>
-            </form>
-        </main>
-        <hr>
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
 
-    <footer>
-            <p>
-                &copy; 2026 Ethiopia House Rental |
-                <a href="../contact-us.html">Contact us</a> |
-                <a href="../faq.html">FAQ</a> |
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#tenantNavbar" aria-controls="tenantNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="tenantNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="requests.html">My Requests</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rental-agreement.html">Rental Agreement</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="py-5">
+        <div class="container">
+            <div class="auth-card">
+                <p class="mb-3"><a href="dashboard.html">&larr; Back to dashboard</a></p>
+                <h1 class="h3 fw-bold mb-4">Edit Profile</h1>
+
+                <form action="dashboard.html" method="post" enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold" for="name">Name:</label>
+                        <input class="form-control" type="text" id="name" name="name" value="Abebe Kebede">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold" for="email">Email:</label>
+                        <input class="form-control" type="email" id="email" name="email" value="abebe.kebede@example.com">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold" for="phone">Phone:</label>
+                        <input class="form-control" type="tel" id="phone" name="phone" value="+251 912 345 678">
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold" for="photo">Profile Photo:</label>
+                        <input class="form-control" type="file" id="photo" name="photo">
+                    </div>
+
+                    <div class="d-flex gap-2 mb-3">
+                        <input class="btn btn-brand" type="submit" value="Update Profile">
+                        <a class="btn btn-light border" href="dashboard.html">Cancel</a>
+                    </div>
+
+                    <p class="mb-0"><a href="change-password.html">Change Password</a></p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <div class="d-flex gap-3">
+                <a href="../contact-us.html">Contact us</a>
+                <a href="../faq.html">FAQ</a>
                 <a href="../term-use.html">Terms of use</a>
-            </p>
-        </footer>
-    </body>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>

@@ -1,94 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Manage Listings - House Rental Management System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Listings - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
 
-<h1>Ethiopia House Rental Management System </h1>
-</p>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ownerNavbar" aria-controls="ownerNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-<p>
-  <a href="dashboard.html">Dashboard</a> |
-  <a href="manage-listings.html">Manage Listings</a> |
-  <a href="rental-requests.html">Rental Requests</a> |
-  <a href="my-tenants.html">My Tenants</a> |
-  <a href="report-user.html">Report User</a> |
-  <a href="view-agreement.html">View Agreement</a> |
-<<<<<<< HEAD
-  <a href="../signin.html">Sign Out</a>
-=======
-  <a href="../faq.html">FAQ</a> |
-  <a href="contact-us.html">Contact Us</a>
->>>>>>> f25d3e421fb8ae85eb9f933f627a641711c835d9
-</p>
-<hr>
+                <div class="collapse navbar-collapse" id="ownerNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="manage-listings.html">Manage Listings</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rental-requests.html">Rental Requests</a></li>
+                        <li class="nav-item"><a class="nav-link" href="my-tenants.html">My Tenants</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="report-user.html">Report User</a></li>
+                                <li><a class="dropdown-item" href="view-agreement.html">View Agreement</a></li>
+                                <li><a class="dropdown-item" href="faq-terms.html">FAQ &amp; Terms</a></li>
+                                <li><a class="dropdown-item" href="../contact-us.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-<h2>Manage Listings</h2>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <a class="d-inline-block mb-3" href="dashboard.html">&larr; Back to dashboard</a>
+            <h1 class="h3 fw-bold mb-4">Manage Listings</h1>
 
-<table border="1" cellpadding="5">
-  <tr>
-    <th>ID</th><th>Title</th><th>Location</th><th>Price (ETB)</th><th>Status</th><th>Actions</th>
-  </tr>
-  <tr>
-    <td>H-001</td><td>2 bedroom house</td><td>Jimma, Hermata</td><td>6,000</td><td>Verified</td>
-    <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
-  </tr>
-  <tr>
-    <td>H-002</td><td>Studio apartment</td><td>Jimma, Bosa Addis</td><td>3,500</td><td>Pending</td>
-    <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
-  </tr>
-  <tr>
-    <td>H-003</td><td>3 bedroom villa</td><td>Addis Ababa, Bole</td><td>18,000</td><td>Rented</td>
-    <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
-  </tr>
-</table>
+            <div class="table-card p-3 mb-5">
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>ID</th><th>Title</th><th>Type</th><th>Location</th><th>Price (ETB)</th><th>Status</th><th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>H-001</td><td>Modern Apartment in Bole</td><td>Apartment</td><td>Bole, Addis Ababa</td><td>12,000</td>
+                                <td><span class="badge text-bg-secondary">Rented</span></td>
+                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                            </tr>
+                            <tr>
+                                <td>H-002</td><td>Single Room in Mekanisa</td><td>Single Room</td><td>Mekanisa, Addis Ababa</td><td>8,000</td>
+                                <td><span class="badge text-bg-success">Available</span></td>
+                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                            </tr>
+                            <tr>
+                                <td>H-003</td><td>Apartment in Piassa</td><td>Apartment</td><td>Piassa, Addis Ababa</td><td>60,000</td>
+                                <td><span class="badge text-bg-secondary">Rented</span></td>
+                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                            </tr>
+                            <tr>
+                                <td>H-004</td><td>Family House in Sarbet</td><td>House</td><td>Sarbet, Addis Ababa</td><td>35,000</td>
+                                <td><span class="badge text-bg-success">Available</span></td>
+                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                            </tr>
+                            <tr>
+                                <td>H-005</td><td>Compound House in CMC</td><td>Compound house</td><td>CMC, Addis Ababa</td><td>45,000</td>
+                                <td><span class="badge text-bg-success">Available</span></td>
+                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                            </tr>
+                            <tr>
+                                <td>H-006</td><td>Modern Villa in Kazanchis</td><td>Villa</td><td>Kazanchis, Addis Ababa</td><td>75,000</td>
+                                <td><span class="badge text-bg-success">Available</span></td>
+                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
 
-<h3>Add New Listing</h3>
-<form action="#">
-  <p>
-    <label for="title">Title:</label><br>
-    <input type="text" id="title" name="title" required>
-  </p>
-  <p>
-    <label for="location">Location:</label><br>
-    <input type="text" id="location" name="location" required>
-  </p>
-  <p>
-    <label for="price">Monthly price (ETB):</label><br>
-    <input type="number" id="price" name="price" min="0" required>
-  </p>
-  <p>
-    <label for="bedrooms">Bedrooms:</label><br>
-    <input type="number" id="bedrooms" name="bedrooms" min="0">
-  </p>
-  <p>
-    <label for="description">Description:</label><br>
-    <textarea id="description" name="description" rows="4" cols="40"></textarea>
-  </p>
-  <p>
-    <label for="photos">Photos:</label><br>
-    <input type="file" id="photos" name="photos" accept="image/*" multiple>
-  </p>
-  <p>
-    <button type="submit">Save listing</button>
-    <button type="reset">Clear</button>
-  </p>
-</form>
+            <div class="auth-card auth-card-wide">
+                <p class="mb-3"><a href="dashboard.html">&larr; Back to dashboard</a></p>
+                <h2 class="h4 fw-bold mb-4">Add New Listing</h2>
+                <form action="#" method="post" enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold" for="title">Title:</label>
+                        <input class="form-control" type="text" id="title" name="title" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold" for="type">House type:</label>
+                        <select class="form-select" id="type" name="type" required>
+                            <option value="">Select type</option>
+                            <option>Room</option>
+                            <option>Apartment</option>
+                            <option>House</option>
+                            <option value="compound">Compound house</option>
+                            <option value="villa">Villa</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold" for="location">Location:</label>
+                        <input class="form-control" type="text" id="location" name="location" required>
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-12 col-sm-6">
+                            <label class="form-label fw-semibold" for="price">Monthly price (ETB):</label>
+                            <input class="form-control" type="number" id="price" name="price" min="0" required>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label class="form-label fw-semibold" for="bedrooms">Bedrooms:</label>
+                            <input class="form-control" type="number" id="bedrooms" name="bedrooms" min="0">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold" for="description">Description:</label>
+                        <textarea class="form-control" id="description" name="description" rows="4"></textarea>
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold" for="photos">Photos:</label>
+                        <input class="form-control" type="file" id="photos" name="photos" accept="image/*" multiple>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" class="btn btn-brand">Save listing</button>
+                        <button type="reset" class="btn btn-light border">Clear</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
 
-<hr>
-<p>
-<<<<<<< HEAD
-  
-  <a href="faq-terms.html">Read FAQ and Terms</a> |
-=======
-  <a href="view-agreement.html">View Agreement</a> |
-  <a href="../faq.html">Read FAQ</a> |
->>>>>>> f25d3e421fb8ae85eb9f933f627a641711c835d9
-  <a href="contact-us.html">Contact Us</a>
-</p>
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <div class="d-flex gap-3">
+                <a href="view-agreement.html">View Agreement</a>
+                <a href="faq-terms.html">Read FAQ and Terms</a>
+                <a href="../contact-us.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
 
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -1,143 +1,168 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manage Users</title>
+    <title>Manage Users - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
     <header>
-        <h1>House Rental Management System</h1>
-        <h2>User Management</h2>
-        <p>Administrator Panel</p>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNavbar" aria-controls="adminNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="adminNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="Administrator_Panel.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Admin_Dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="ManageUsers.html">Manage Users</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Verify_Listings.html">Verify Listings</a></li>
+                        <li class="nav-item"><a class="nav-link" href="View_Reports.html">Reports</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="Administrator_Panel.html">Home</a></li>
-            <li><a href="Admin_Dashboard.html">Dashboard</a></li>
-            <li><a href="ManageUsers.html">Manage Users</a></li>
-            <li><a href="Verify_Listings.html">Verify Listings</a></li>
-            <li><a href="View_Reports.html">View Reports</a></li>
-        </ul>
-    </nav>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <a class="d-inline-block mb-3" href="Administrator_Panel.html">&larr; Back to admin panel</a>
+            <h1 class="h3 fw-bold mb-1">Manage Registered Users</h1>
+            <p class="text-muted-custom mb-4">View and manage tenant and house owner accounts.</p>
 
-    <main>
+            <section class="content-box mb-4">
+                <h2 class="h5 fw-bold mb-3">Search and Filter Users</h2>
+                <form action="#" method="get">
+                    <div class="row g-3 align-items-end">
+                        <div class="col-12 col-md-4">
+                            <label class="form-label fw-semibold" for="search">Search by Name or User ID:</label>
+                            <input class="form-control" type="search" id="search" name="search">
+                        </div>
 
-        <h2>Manage Registered Users</h2>
-        <p>View and manage tenant and house owner accounts.</p>
+                        <div class="col-12 col-md-3">
+                            <label class="form-label fw-semibold" for="role">User Role:</label>
+                            <select class="form-select" id="role" name="role">
+                                <option value="">All Roles</option>
+                                <option value="tenant">Tenant</option>
+                                <option value="owner">House Owner</option>
+                            </select>
+                        </div>
 
-        <section>
-            <h3>Search and Filter Users</h3>
+                        <div class="col-12 col-md-3">
+                            <label class="form-label fw-semibold" for="status">Account Status:</label>
+                            <select class="form-select" id="status" name="status">
+                                <option value="">All Statuses</option>
+                                <option value="active">Active</option>
+                                <option value="suspended">Suspended</option>
+                            </select>
+                        </div>
 
-            <form action="#" method="get">
+                        <div class="col-12 col-md-2 d-flex gap-2">
+                            <button type="submit" class="btn btn-brand btn-sm">Search Users</button>
+                            <button type="reset" class="btn btn-light border btn-sm">Clear Filters</button>
+                        </div>
+                    </div>
+                </form>
+            </section>
 
-                <p>
-                    <label for="search">Search by Name or User ID:</label>
-                    <input type="search" id="search" name="search">
-                </p>
+            <section class="mb-4">
+                <h2 class="h5 fw-bold mb-3">Registered Users</h2>
+                <div class="table-card p-3">
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>User ID</th>
+                                    <th>Full Name</th>
+                                    <th>Role</th>
+                                    <th>Phone</th>
+                                    <th>Email</th>
+                                    <th>Account Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>U001</td>
+                                    <td>Dereje Kebede</td>
+                                    <td>House Owner</td>
+                                    <td>0911000001</td>
+                                    <td>dereje@example.com</td>
+                                    <td><span class="badge text-bg-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>U002</td>
+                                    <td>Abebe Kebede</td>
+                                    <td>Tenant</td>
+                                    <td>+251 912 345 678</td>
+                                    <td>abebe.kebede@example.com</td>
+                                    <td><span class="badge text-bg-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>U003</td>
+                                    <td>Dawit Alemu</td>
+                                    <td>Tenant</td>
+                                    <td>0979880657</td>
+                                    <td>dawit@example.com</td>
+                                    <td><span class="badge text-bg-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>U004</td>
+                                    <td>Marta Tesfaye</td>
+                                    <td>Tenant</td>
+                                    <td>0911000004</td>
+                                    <td>marta@example.com</td>
+                                    <td><span class="badge text-bg-danger">Suspended</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
 
-                <p>
-                    <label for="role">User Role:</label>
-                    <select id="role" name="role">
-                        <option value="">All Roles</option>
-                        <option value="tenant">Tenant</option>
-                        <option value="owner">House Owner</option>
-                    </select>
-                </p>
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <section class="summary-card">
+                        <h2 class="h5 fw-bold mb-3">User Account Management</h2>
+                        <ul class="mb-0 d-grid gap-1">
+                            <li>View registered user information.</li>
+                            <li>Review tenant and house owner accounts.</li>
+                            <li>Suspend accounts that violate system rules.</li>
+                            <li>Reactivate suspended accounts when appropriate.</li>
+                            <li>Identify suspicious user activities.</li>
+                            <li>Review user account complaints.</li>
+                        </ul>
+                    </section>
+                </div>
 
-                <p>
-                    <label for="status">Account Status:</label>
-                    <select id="status" name="status">
-                        <option value="">All Statuses</option>
-                        <option value="active">Active</option>
-                        <option value="suspended">Suspended</option>
-                    </select>
-                </p>
-
-                <button type="submit">Search Users</button>
-                <button type="reset">Clear Filters</button>
-
-            </form>
-        </section>
-
-        <section>
-            <h3>Registered Users</h3>
-
-            <table border="1">
-                <thead>
-                    <tr>
-                        <th>User ID</th>
-                        <th>Full Name</th>
-                        <th>Role</th>
-                        <th>Phone</th>
-                        <th>Email</th>
-                        <th>Account Status</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>U001</td>
-                        <td>Abebe Bekele</td>
-                        <td>House Owner</td>
-                        <td>0911000001</td>
-                        <td>abebe@example.com</td>
-                        <td>Active</td>
-                    </tr>
-
-                    <tr>
-                        <td>U002</td>
-                        <td>Hana Tadesse</td>
-                        <td>Tenant</td>
-                        <td>0911000002</td>
-                        <td>hana@example.com</td>
-                        <td>Active</td>
-                    </tr>
-
-                    <tr>
-                        <td>U003</td>
-                        <td>Mohammed Ali</td>
-                        <td>Tenant</td>
-                        <td>0911000003</td>
-                        <td>mohammed@example.com</td>
-                        <td>Suspended</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <section>
-            <h3>User Account Management</h3>
-
-            <ul>
-                <li>View registered user information.</li>
-                <li>Review tenant and house owner accounts.</li>
-                <li>Suspend accounts that violate system rules.</li>
-                <li>Reactivate suspended accounts when appropriate.</li>
-                <li>Identify suspicious user activities.</li>
-                <li>Review user account complaints.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h3>Account Management Guidelines</h3>
-
-            <ol>
-                <li>Review the user's registration information.</li>
-                <li>Check the user's account status.</li>
-                <li>Investigate reported account problems.</li>
-                <li>Take appropriate action according to system rules.</li>
-            </ol>
-        </section>
-
+                <div class="col-12 col-md-6">
+                    <section class="summary-card">
+                        <h2 class="h5 fw-bold mb-3">Account Management Guidelines</h2>
+                        <ol class="mb-0 d-grid gap-1">
+                            <li>Review the user's registration information.</li>
+                            <li>Check the user's account status.</li>
+                            <li>Investigate reported account problems.</li>
+                            <li>Take appropriate action according to system rules.</li>
+                        </ol>
+                    </section>
+                </div>
+            </div>
+        </div>
     </main>
 
-    <footer>
-        <p>House Rental Management System - Admin Section</p>
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <p class="mb-0">House Rental Management System - Admin Section</p>
+        </div>
     </footer>
 
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

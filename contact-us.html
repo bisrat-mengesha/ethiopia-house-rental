@@ -3,64 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact us - Ethiopia House Rental</title>
+    <title>Contact Us - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <h1>Ethiopia House Rental</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="signin.html">Log In</a></li>
-                <li><a href="register.html">Register</a></li>
-                <li><a href="contact-us.html">Contact Us</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="index.html">Ethiopia House Rental</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <div class="d-flex align-items-center gap-2 ms-auto mt-2 mt-lg-0">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="btn btn-outline-brand btn-sm rounded-pill px-3" href="register.html">Register</a>
+                        <div class="dropdown">
+                            <button class="btn btn-light border btn-sm rounded-pill px-3 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Menu
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="signin.html">Log In</a></li>
+                                <li><a class="dropdown-item active" href="contact-us.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </nav>
     </header>
-    <hr>
 
-    <main>
-        <h2>Contact Us</h2>
-        <p>Have a question or problem? Write to us and we will get back to you as soon as possible, within 3 working days.</p>
+    <main class="py-5">
+        <div class="container">
+            <div class="reading-column">
+                <p class="mb-3"><a href="index.html">&larr; Back to home</a></p>
+                <h1 class="h3 fw-bold mb-2">Contact Us</h1>
+                <p class="text-muted-custom mb-4">Have a question or problem? Write to us and we will get back to you as soon as possible, within 3 working days.</p>
 
-        <h3>Our Contact Information</h3>
-        <p>Email: info@ethiopiahouserental.com</p>
-        <p>Phone: +251 11 123 4567</p>
-        <p>Address: Addis Ababa, Ethiopia</p>
-        <p>Telegram: @ethiopiahouserental</p>
-        <p>Office Hours: 9:00 AM - 5:00 PM, Monday to Friday</p>
+                <div class="content-box mb-4">
+                    <h2 class="h5 fw-bold mb-3">Our Contact Information</h2>
+                    <p class="mb-1">Email: info@ethiopiahouserental.com</p>
+                    <p class="mb-1">Phone: +251 11 123 4567</p>
+                    <p class="mb-1">Address: Addis Ababa, Ethiopia</p>
+                    <p class="mb-1">Telegram: @ethiopiahouserental</p>
+                    <p class="mb-0">Office Hours: 9:00 AM - 5:00 PM, Monday to Friday</p>
+                </div>
 
-        <h3>Send us a Message</h3>
-        <form action="#" method="post">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required><br><br>
+                <div class="content-box mb-4">
+                    <h2 class="h5 fw-bold mb-3">Send us a Message</h2>
+                    <form action="#" method="post">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="name">Name:</label>
+                            <input class="form-control" type="text" id="name" name="name" required>
+                        </div>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required><br><br>
-            <label for="subject">Subject:</label>
-            <input type="text" id="subject" name="subject" required><br><br>
-            <label for="message">Message:</label><br>
-            <br>
-            <textarea id="message" name="message" rows="5" cols="40" required></textarea><br><br>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="email">Email:</label>
+                            <input class="form-control" type="email" id="email" name="email" required>
+                        </div>
 
-            <button type="submit">Send message</button>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="subject">Subject:</label>
+                            <input class="form-control" type="text" id="subject" name="subject" required>
+                        </div>
 
-        </form>
-        <h3>Before you write</h3>
-        <ul>
-            <li>Find answers to common questions in the <a href="faq.html">FAQ</a>.</li>
-            <li>Read our <a href="term-use.html">Terms of Use</a> to see what we do and do not do.</li>
-        </ul>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="message">Message:</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-brand">Send message</button>
+                    </form>
+                </div>
+
+                <div class="content-box">
+                    <h2 class="h5 fw-bold mb-2">Before you write</h2>
+                    <ul class="mb-0">
+                        <li>Find answers to common questions in the <a href="faq.html">FAQ</a>.</li>
+                        <li>Read our <a href="term-use.html">Terms of Use</a> to see what we do and do not do.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
     </main>
 
-    <hr>
-    <footer>
-        <p>
-            &copy; 2026 Ethiopia House Rental |
-            <a href="contact-us.html">Contact us</a> |
-            <a href="faq.html">FAQ</a> |
-            <a href="term-use.html">Terms of use</a>
-        </p>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom">
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">Support</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact-us.html">Contact Us</a></li>
+                        <li><a href="term-use.html">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">For Owners</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="owner-registration.html">Owner Registration</a></li>
+                        <li><a href="agreement.html">Rental Agreement</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">For Tenants</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="index.html">Browse Houses</a></li>
+                        <li><a href="tenant-registration.html">Tenant Registration</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-3 text-center text-sm-start">
+                <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            </div>
+        </div>
     </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

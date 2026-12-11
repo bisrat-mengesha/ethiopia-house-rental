@@ -4,215 +4,246 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Owner Registration - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <h1>Ethiopia House Rental</h1>
-        <nav>
-            <a href="index.html">Home</a> |
-            <a href="signin.html">Sign in</a>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="index.html">Ethiopia House Rental</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <div class="d-flex align-items-center gap-2 ms-auto mt-2 mt-lg-0">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="btn btn-outline-brand btn-sm rounded-pill px-3" href="register.html">Register</a>
+                        <div class="dropdown">
+                            <button class="btn btn-light border btn-sm rounded-pill px-3 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Menu
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="signin.html">Log In</a></li>
+                                <li><a class="dropdown-item" href="contact-us.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </nav>
     </header>
 
-    <hr>
+    <main class="py-5">
+        <div class="container">
+            <div class="auth-card auth-card-wide">
+                <p class="mb-3"><a href="register.html">&larr; Back to account selection</a></p>
 
-    <main>
-        <p><a href="register.html">&larr; Back to account selection</a></p>
-
-        <h2>Register as a House Owner or Real Estate Organization</h2>
-        <p>
-            For individual landlords, family property owners, property
-            management agencies, and real estate developers.
-        </p>
-
-        <form method="post" enctype="multipart/form-data">
-            <fieldset>
-                <legend>Owner Category</legend>
-                <p>Select the category that best describes you:</p>
-
-                <p>
-                    <label>
-                        <input type="radio" name="owner_type" value="individual" checked>
-                        <strong>Individual Homeowner</strong> — Single private property owner
-                    </label>
-                    <br>
-                    <label>
-                        <input type="radio" name="owner_type" value="group">
-                        <strong>Family or Joint Owners</strong> — Shared or family property
-                    </label>
-                    <br>
-                    <label>
-                        <input type="radio" name="owner_type" value="company">
-                        <strong>Organization or Real Estate Agency</strong> — Registered business
-                    </label>
-                </p>
-            </fieldset>
-
-            <fieldset>
-                <legend>Owner or Organization Information</legend>
-
-                <p>
-                    <label>
-                        Full name or organization name:
-                        <input type="text" name="owner_name" required
-                               placeholder="Your name or organization name">
-                    </label>
+                <h1 class="h3 fw-bold mb-2">Register as a House Owner or Real Estate Organization</h1>
+                <p class="text-muted-custom mb-4">
+                    For individual landlords, family property owners, property
+                    management agencies, and real estate developers.
                 </p>
 
-                <p>
-                    <label>
-                        Authorized representative or manager:
-                        <input type="text" name="rep_name"
-                               placeholder="Primary contact person's name">
-                    </label>
+                <form method="post" enctype="multipart/form-data">
+                    <fieldset class="mb-4">
+                        <legend class="h5 fw-bold border-bottom pb-2 mb-3">Owner Category</legend>
+                        <p class="text-muted-custom mb-2">Select the category that best describes you:</p>
+
+                        <div class="form-check mb-2">
+                            <input id="owner-type-individual" class="form-check-input" type="radio" name="owner_type" value="individual" checked>
+                            <label class="form-check-label" for="owner-type-individual">
+                                <strong>Individual Homeowner</strong> — Single private property owner
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input id="owner-type-group" class="form-check-input" type="radio" name="owner_type" value="group">
+                            <label class="form-check-label" for="owner-type-group">
+                                <strong>Family or Joint Owners</strong> — Shared or family property
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-0">
+                            <input id="owner-type-company" class="form-check-input" type="radio" name="owner_type" value="company">
+                            <label class="form-check-label" for="owner-type-company">
+                                <strong>Organization or Real Estate Agency</strong> — Registered business
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="mb-4">
+                        <legend class="h5 fw-bold border-bottom pb-2 mb-3">Owner or Organization Information</legend>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-name">Full name or organization name:</label>
+                            <input id="owner-name" class="form-control" type="text" name="owner_name" required
+                                   placeholder="Your name or organization name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-rep">Authorized representative or manager:</label>
+                            <input id="owner-rep" class="form-control" type="text" name="rep_name"
+                                   placeholder="Primary contact person's name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-id-type">Identification document type:</label>
+                            <select id="owner-id-type" class="form-select" name="id_type" required>
+                                <option value="fayda">National ID (Fayda)</option>
+                                <option value="passport">Passport</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-id">National ID or passport number:</label>
+                            <input id="owner-id" class="form-control" type="text" name="owner_id" required
+                                   placeholder="Enter your ID or passport number">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-id-photo">Upload an ID or passport image or PDF:</label>
+                            <input id="owner-id-photo" class="form-control" type="file" name="owner_id_photo"
+                                   accept="image/*,.pdf" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-license">Commercial license or registration number:</label>
+                            <input id="owner-license" class="form-control" type="text" name="trade_license"
+                                   placeholder="For organizations">
+                        </div>
+
+                        <div class="mb-0">
+                            <label class="form-label fw-semibold" for="owner-tin">Taxpayer Identification Number (TIN):</label>
+                            <input id="owner-tin" class="form-control" type="text" name="tin_number"
+                                   placeholder="Optional for individuals">
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="mb-4">
+                        <legend class="h5 fw-bold border-bottom pb-2 mb-3">Contact Information</legend>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-phone">Phone number:</label>
+                            <input id="owner-phone" class="form-control" type="tel" name="phone" required
+                                   pattern="^(\+251|0)[79][0-9]{8}$"
+                                   placeholder="+251911223344 or 0911223344"
+                                   title="Enter an Ethiopian mobile number starting with +251 or 0">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-alt-phone">Alternative phone number:</label>
+                            <input id="owner-alt-phone" class="form-control" type="tel" name="alt_phone"
+                                   pattern="^(\+251|0)[79][0-9]{8}$"
+                                   placeholder="+251911223344">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-email">Email address:</label>
+                            <input id="owner-email" class="form-control" type="email" name="email" required
+                                   placeholder="contact@example.com">
+                        </div>
+
+                        <div class="mb-0">
+                            <label class="form-label fw-semibold" for="owner-city">City or regional state:</label>
+                            <select id="owner-city" class="form-select" name="city">
+                                <option>Addis Ababa</option>
+                                <option>Dire Dawa</option>
+                                <option>Oromia</option>
+                                <option>Amhara</option>
+                                <option>Sidama</option>
+                                <option>Tigray</option>
+                                <option>Somali</option>
+                                <option>South Ethiopia</option>
+                                <option>Central Ethiopia</option>
+                                <option>Southwest Ethiopia</option>
+                                <option>Harari</option>
+                                <option>Afar</option>
+                                <option>Benishangul-Gumuz</option>
+                                <option>Gambella</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="mb-4">
+                        <legend class="h5 fw-bold border-bottom pb-2 mb-3">Account Security</legend>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="owner-password">Password (at least 6 characters):</label>
+                            <input id="owner-password" class="form-control" type="password" name="password" minlength="6" required>
+                        </div>
+
+                        <div class="mb-0">
+                            <label class="form-label fw-semibold" for="owner-password-confirm">Confirm password:</label>
+                            <input id="owner-password-confirm" class="form-control" type="password" name="password_confirm"
+                                   minlength="6" required>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-check mb-4">
+                        <input id="owner-terms" class="form-check-input" type="checkbox" name="terms" required>
+                        <label class="form-check-label" for="owner-terms">
+                            I agree to the <a href="term-use.html">terms of use</a>
+                            and confirm that the property and ownership documents I
+                            submit are genuine and authorized.
+                        </label>
+                    </div>
+
+                    <div class="d-grid mb-4">
+                        <button type="submit" class="btn btn-brand">Complete Owner Registration</button>
+                    </div>
+                </form>
+
+                <p class="mb-2">
+                    Looking to rent a house?
+                    <a href="tenant-registration.html">Register as a tenant</a>.
                 </p>
 
-                <p>
-                    <label>
-                        Identification document type:
-                        <select name="id_type" required>
-                            <option value="fayda">National ID (Fayda)</option>
-                            <option value="passport">Passport</option>
-                        </select>
-                    </label>
+                <p class="mb-0">
+                    Already have an account?
+                    <a href="signin.html">Sign in</a>.
                 </p>
-
-                <p>
-                    <label>
-                        National ID or passport number:
-                        <input type="text" name="owner_id" required
-                               placeholder="Enter your ID or passport number">
-                    </label>
-                </p>
-
-                <p>
-                    <label>
-                        Upload an ID or passport image or PDF:
-                        <input type="file" name="owner_id_photo"
-                               accept="image/*,.pdf" required>
-                    </label>
-                </p>
-
-                <p>
-                    <label>
-                        Commercial license or registration number:
-                        <input type="text" name="trade_license"
-                               placeholder="For organizations">
-                    </label>
-                </p>
-
-                <p>
-                    <label>
-                        Taxpayer Identification Number (TIN):
-                        <input type="text" name="tin_number"
-                               placeholder="Optional for individuals">
-                    </label>
-                </p>
-            </fieldset>
-
-            <fieldset>
-                <legend>Contact Information</legend>
-
-                <p>
-                    <label>
-                        Phone number:
-                        <input type="tel" name="phone" required
-                               pattern="^(\+251|0)[79][0-9]{8}$"
-                               placeholder="+251911223344 or 0911223344"
-                               title="Enter an Ethiopian mobile number starting with +251 or 0">
-                    </label>
-                </p>
-
-                <p>
-                    <label>
-                        Alternative phone number:
-                        <input type="tel" name="alt_phone"
-                               pattern="^(\+251|0)[79][0-9]{8}$"
-                               placeholder="+251911223344">
-                    </label>
-                </p>
-
-                <p>
-                    <label>
-                        Email address:
-                        <input type="email" name="email" required
-                               placeholder="contact@example.com">
-                    </label>
-                </p>
-
-                <p>
-                    <label>
-                        City or regional state:
-                        <select name="city">
-                            <option>Addis Ababa</option>
-                            <option>Dire Dawa</option>
-                            <option>Oromia</option>
-                            <option>Amhara</option>
-                            <option>Sidama</option>
-                            <option>Tigray</option>
-                            <option>Somali</option>
-                            <option>South Ethiopia</option>
-                            <option>Central Ethiopia</option>
-                            <option>Southwest Ethiopia</option>
-                            <option>Harari</option>
-                            <option>Afar</option>
-                            <option>Benishangul-Gumuz</option>
-                            <option>Gambella</option>
-                        </select>
-                    </label>
-                </p>
-            </fieldset>
-
-            <fieldset>
-                <legend>Account Security</legend>
-
-                <p>
-                    <label>
-                        Password (at least 6 characters):
-                        <input type="password" name="password" minlength="6" required>
-                    </label>
-                </p>
-
-                <p>
-                    <label>
-                        Confirm password:
-                        <input type="password" name="password_confirm"
-                               minlength="6" required>
-                    </label>
-                </p>
-            </fieldset>
-
-            <p>
-                <label>
-                    <input type="checkbox" name="terms" required>
-                    I agree to the <a href="term-use.html">terms of use</a>
-                    and confirm that the property and ownership documents I
-                    submit are genuine and authorized.
-                </label>
-            </p>
-
-            <p><button type="submit">Complete Owner Registration</button></p>
-        </form>
-
-        <p>
-            Looking to rent a house?
-            <a href="tenant-registration.html">Register as a tenant</a>.
-        </p>
-
-        <p>
-            Already have an account?
-            <a href="signin.html">Sign in</a>.
-        </p>
+            </div>
+        </div>
     </main>
 
-    <hr>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom">
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">Support</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact-us.html">Contact Us</a></li>
+                        <li><a href="term-use.html">Terms of Use</a></li>
+                    </ul>
+                </div>
 
-    <footer>
-        <p>
-            &copy; 2026 Ethiopia House Rental |
-            <a href="contact-us.html">Contact us</a> |
-            <a href="faq.html">FAQ</a>
-        </p>
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">For Owners</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="owner-registration.html">Owner Registration</a></li>
+                        <li><a href="agreement.html">Rental Agreement</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">For Tenants</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="index.html">Browse Houses</a></li>
+                        <li><a href="tenant-registration.html">Tenant Registration</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-3 text-center text-sm-start">
+                <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            </div>
+        </div>
     </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

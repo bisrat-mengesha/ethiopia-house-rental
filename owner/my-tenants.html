@@ -1,54 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Tenants - House Rental Management System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tenants - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
 
-<h1>Ethiopia House Rental Management System</h1>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ownerNavbar" aria-controls="ownerNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
+                <div class="collapse navbar-collapse" id="ownerNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="manage-listings.html">Manage Listings</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rental-requests.html">Rental Requests</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="my-tenants.html">My Tenants</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="report-user.html">Report User</a></li>
+                                <li><a class="dropdown-item" href="view-agreement.html">View Agreement</a></li>
+                                <li><a class="dropdown-item" href="faq-terms.html">FAQ &amp; Terms</a></li>
+                                <li><a class="dropdown-item" href="../contact-us.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-<p>
-  <a href="dashboard.html">Dashboard</a> |
-  <a href="manage-listings.html">Manage Listings</a> |
-  <a href="rental-requests.html">Rental Requests</a> |
-  <a href="my-tenants.html">My Tenants</a> |
-  <a href="report-user.html">Report User</a> |
-<<<<<<< HEAD
-  <a href="contact-us.html">Contact Us</a> |
-  <a href="../signin.html">Sign Out</a>
-=======
-  <a href="view-agreement.html">View Agreement</a> |
-  <a href="../faq.html">FAQ</a> |
-  <a href="contact-us.html">Contact Us</a>
->>>>>>> f25d3e421fb8ae85eb9f933f627a641711c835d9
-</p>
-<hr>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <a class="d-inline-block mb-3" href="dashboard.html">&larr; Back to dashboard</a>
+            <h1 class="h3 fw-bold mb-4">View My Tenants</h1>
 
-<h2>View My Tenants</h2>
+            <div class="table-card p-3">
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Tenant name</th><th>Phone</th><th>House</th><th>Start date</th><th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Abebe Kebede</td><td>+251 912 345 678</td><td>H-001</td><td>2026-12-01</td>
+                                <td><a href="#">View</a></td>
+                            </tr>
+                            <tr>
+                                <td>Dawit Alemu</td><td>0979880657</td><td>H-003</td><td>2026-08-01</td>
+                                <td><a href="#">View</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
 
-<table border="1" cellpadding="5">
-  <tr>
-    <th>Tenant name</th><th>Phone</th><th>House</th><th>Start date</th><th>Details</th>
-  </tr>
-  <tr>
-    <td>Dawit Alemu</td><td>0979880657</td><td>H-003</td><td>2026-08-01</td>
-    <td><a href="#">View</a></td>
-  </tr>
-  <tr>
-    <td>Hana Girma</td><td>0989301234</td><td>H-001</td><td>2026-09-15</td>
-    <td><a href="#">View</a></td>
-  </tr>
-</table>
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <div class="d-flex gap-3">
+                <a href="view-agreement.html">View Agreement</a>
+                <a href="../faq.html">Read FAQ</a>
+                <a href="../contact-us.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
 
-<hr>
-<p>
-  <a href="view-agreement.html">View Agreement</a> |
-  <a href="../faq.html">Read FAQ</a> |
-  <a href="contact-us.html">Contact Us</a>
-</p>
-
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

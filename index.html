@@ -4,129 +4,247 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Browse Houses - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <h1>Ethiopia House Rental</h1>
-        <nav>
-            <a href="index.html">Home</a> |
-            <a href="signin.html">Log In</a> |
-            <a href="register.html">Register</a> |
-            <a href="contact-us.html">Contact Us</a>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="index.html">Ethiopia House Rental</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="nav category-tabs mx-lg-auto my-2 my-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">All</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Apartment</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Room</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">House</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Villa</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+                        <a class="btn btn-outline-brand btn-sm rounded-pill px-3" href="register.html">Register</a>
+                        <div class="dropdown">
+                            <button class="btn btn-light border btn-sm rounded-pill px-3 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Menu
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="signin.html">Log In</a></li>
+                                <li><a class="dropdown-item" href="contact-us.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </nav>
     </header>
 
-    <hr>
+    <main class="py-4">
+        <div class="container">
+            <section class="mb-5">
+                <h1 class="visually-hidden">Find a House to Rent</h1>
+                <form class="search-pill-wrap">
+                    <div class="search-pill">
+                        <div class="row g-2 align-items-center">
+                            <div class="col-12 col-lg-4 search-pill-field">
+                                <label class="search-pill-label" for="search-area">Area</label>
+                                <input id="search-area" class="form-control" type="text" name="area" list="ethiopia-locations"
+                                       placeholder="Bole, Hawassa, Bahir Dar, Adama">
+                                <datalist id="ethiopia-locations">
+                                    <option value="Addis Ababa - Bole">
+                                    <option value="Addis Ababa - Kazanchis">
+                                    <option value="Addis Ababa - CMC">
+                                    <option value="Addis Ababa - Sarbet">
+                                    <option value="Addis Ababa - Piassa">
+                                    <option value="Addis Ababa - Summit">
+                                    <option value="Addis Ababa - Yeka">
+                                    <option value="Addis Ababa - Megenagna">
+                                    <option value="Hawassa">
+                                    <option value="Bahir Dar">
+                                    <option value="Adama (Nazret)">
+                                    <option value="Dire Dawa">
+                                    <option value="Mekelle">
+                                    <option value="Gondar">
+                                    <option value="Bishoftu (Debre Zeyit)">
+                                    <option value="Jimma">
+                                    <option value="Jigjiga">
+                                    <option value="Dessie">
+                                </datalist>
+                            </div>
 
-    <main>
-        <h2>Find a House to Rent</h2>
-        <form>
-            
+                            <div class="col-12 col-lg-3 search-pill-field">
+                                <label class="search-pill-label" for="search-maxprice">Max price (ETB)</label>
+                                <input id="search-maxprice" class="form-control" type="number" name="maxprice" min="0" step="500" placeholder="Any">
+                            </div>
 
-                <p>
-                    <label>
-                        Area or city:
-                        <input type="text" name="area" list="ethiopia-locations"
-                               placeholder="Bole, Hawassa, Bahir Dar, Adama">
-                        <datalist id="ethiopia-locations">
-                            <option value="Addis Ababa - Bole">
-                            <option value="Addis Ababa - Kazanchis">
-                            <option value="Addis Ababa - CMC">
-                            <option value="Addis Ababa - Sarbet">
-                            <option value="Addis Ababa - Piassa">
-                            <option value="Addis Ababa - Summit">
-                            <option value="Addis Ababa - Yeka">
-                            <option value="Addis Ababa - Megenagna">
-                            <option value="Hawassa">
-                            <option value="Bahir Dar">
-                            <option value="Adama (Nazret)">
-                            <option value="Dire Dawa">
-                            <option value="Mekelle">
-                            <option value="Gondar">
-                            <option value="Bishoftu (Debre Zeyit)">
-                            <option value="Jimma">
-                            <option value="Jigjiga">
-                            <option value="Dessie">
-                        </datalist>
-                    </label>
-                </p>
+                            <div class="col-12 col-lg-2 search-pill-field search-pill-field-last">
+                                <label class="search-pill-label" for="search-bedrooms">Bedrooms</label>
+                                <select id="search-bedrooms" class="form-select" name="bedrooms">
+                                    <option value="">Any</option>
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3</option>
+                                    <option>4 or more</option>
+                                </select>
+                            </div>
 
-                <p>
-                    <label>
-                        Maximum price (ETB):
-                        <input type="number" name="maxprice" min="0" step="500">
-                    </label>
-                    <label>
-                        Minimum price (ETB):
-                        <input type="number" name="minprice" min="0" step="500"/>
-                    </label>
-                </p>
+                            <div class="col-12 col-lg-3 d-flex align-items-center justify-content-lg-end gap-2 mt-2 mt-lg-0">
+                                <button type="button" class="btn filter-pill-btn" data-bs-toggle="modal" data-bs-target="#filtersModal">
+                                    Filters
+                                </button>
+                                <button type="submit" class="btn btn-brand search-circle-btn" aria-label="Search Houses">
+                                    Go
+                                </button>
+                            </div>
+                        </div>
+                    </div>
 
-                <p>
-                    <label>
-                        House type:
-                        <select name="type">
-                            <option value="">Any type</option>
-                            <option>Room</option>
-                            <option>Apartment</option>
-                            <option>House</option>
-                            <option value="compound">Compound house </option>
-                            <option value="villa">Villa</option>
-                        </select>
-                    </label>
-                </p>
+                    <!-- Filters Modal inside the same form -->
+                    <div class="modal fade" id="filtersModal" tabindex="-1" aria-labelledby="filtersModalLabel" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h2 class="modal-title fs-5" id="filtersModalLabel">Filters</h2>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <div class="mb-3">
+                                        <label class="form-label fw-semibold" for="search-minprice">Minimum price (ETB):</label>
+                                        <input id="search-minprice" class="form-control" type="number" name="minprice" min="0" step="500" placeholder="0">
+                                    </div>
+                                    <div class="mb-2">
+                                        <label class="form-label fw-semibold" for="search-type">House type:</label>
+                                        <select id="search-type" class="form-select" name="type">
+                                            <option value="">Any type</option>
+                                            <option>Room</option>
+                                            <option>Apartment</option>
+                                            <option>House</option>
+                                            <option value="compound">Compound house </option>
+                                            <option value="villa">Villa</option>
+                                        </select>
+                                    </div>
+                                    <p class="text-muted-custom small mb-0">Set maximum price directly in the search bar above.</p>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-light border" data-bs-dismiss="modal">Done</button>
+                                    <button type="submit" class="btn btn-brand">Search Houses</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </section>
 
-                <p>
-                    <label>
-                        Bedrooms:
-                        <select name="bedrooms">
-                            <option value="">Any</option>
-                            <option>1</option>
-                            <option>2</option>
-                            <option>3</option>
-                            <option>4 or more</option>
-                        </select>
-                    </label>
-                </p>
+            <section>
+                <h2 class="h4 fw-bold mb-3">Stay in Addis Ababa</h2>
+                <div class="row row-cols-2 row-cols-md-3 g-4">
+                    <div class="col">
+                        <a class="square-house-card details-link" href="house_detaile/house-detail.html">
+                            <img src="owner/HouseOwnerAssets/MyHouse1.png" alt="Apartment in Bole, Addis Ababa" class="square-house-img">
+                            <p class="square-house-title">Bole, Addis Ababa</p>
+                            <p class="square-house-type">Apartment</p>
+                            <p class="square-house-price">12,000 ETB/month</p>
+                        </a>
+                    </div>
 
-                <p><button type="submit">Search Houses</button></p>
-          
-        </form>
+                    <div class="col">
+                        <a class="square-house-card details-link" href="house_detaile/house-detail-2.html">
+                            <img src="owner/HouseOwnerAssets/MyHouse2.png" alt="Single room in Mekanisa, Addis Ababa" class="square-house-img">
+                            <p class="square-house-title">Mekanisa, Addis Ababa</p>
+                            <p class="square-house-type">Single Room</p>
+                            <p class="square-house-price">8,000 ETB/month</p>
+                        </a>
+                    </div>
 
-        <h2>Recently Added Houses</h2>
-        <ul>
-            <li>
-                <img src="owner/HouseOwnerAssets/MyHouse1.png" alt="Apartment in Bole, Addis Ababa" width="150px" height="100px">
-                <p>Location: Bole, Addis Ababa</p>
-                <p>Type: Apartment</p>
-                <p>Price: 12,000 ETB/month</p>
-                <a class="details-link" href="house_detaile/house-detail.html">View Details</a>
-            </li>
-            <li>
-                <img src="owner/HouseOwnerAssets/MyHouse2.png" alt="Single room in Mekanisa, Addis Ababa" width="150px" height="100px">
-                <p>Location: Mekanisa, Addis Ababa</p>
-                <p>Type: Single Room</p>
-                <p>Price: 25,000 ETB/month</p>
-                <a class="details-link" href="house_detaile/house-detail-2.html">View Details</a>
-            </li>
-            <li>
-                <img src="owner/HouseOwnerAssets/MyHouse3.png" alt="Apartment in Piassa, Addis Ababa" width="150px" height="100px">
-                <p>Location: Piassa, Addis Ababa</p>
-                <p>Type: Apartment</p>
-                <p>Price: 60,000 ETB/month</p>
-                <a class="details-link" href="house_detaile/house-detail-3.html">View Details</a>
-            </li>
-        </ul>
+                    <div class="col">
+                        <a class="square-house-card details-link" href="house_detaile/house-detail-3.html">
+                            <img src="owner/HouseOwnerAssets/MyHouse3.png" alt="Apartment in Piassa, Addis Ababa" class="square-house-img">
+                            <p class="square-house-title">Piassa, Addis Ababa</p>
+                            <p class="square-house-type">Apartment</p>
+                            <p class="square-house-price">60,000 ETB/month</p>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="square-house-card details-link" href="house_detaile/house-detail-4.html">
+                            <img src="owner/HouseOwnerAssets/MyHouse4.png" alt="Family house in Sarbet, Addis Ababa" class="square-house-img">
+                            <p class="square-house-title">Sarbet, Addis Ababa</p>
+                            <p class="square-house-type">House</p>
+                            <p class="square-house-price">35,000 ETB/month</p>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="square-house-card details-link" href="house_detaile/house-detail-5.html">
+                            <img src="owner/HouseOwnerAssets/MyHouse5.png" alt="Compound house in CMC, Addis Ababa" class="square-house-img">
+                            <p class="square-house-title">CMC, Addis Ababa</p>
+                            <p class="square-house-type">Compound house</p>
+                            <p class="square-house-price">45,000 ETB/month</p>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="square-house-card details-link" href="house_detaile/house-detail-6.html">
+                            <img src="owner/HouseOwnerAssets/MyHouse6.png" alt="Modern villa in Kazanchis, Addis Ababa" class="square-house-img">
+                            <p class="square-house-title">Kazanchis, Addis Ababa</p>
+                            <p class="square-house-type">Villa</p>
+                            <p class="square-house-price">75,000 ETB/month</p>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
 
-    <hr>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom">
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">Support</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact-us.html">Contact Us</a></li>
+                        <li><a href="term-use.html">Terms of Use</a></li>
+                    </ul>
+                </div>
 
-    <footer>
-        <p>
-            &copy; 2026 Ethiopia House Rental |
-            <a href="contact-us.html">Contact Us</a> |
-            <a href="term-use.html">Terms of Use</a>
-        </p>
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">For Owners</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="owner-registration.html">Owner Registration</a></li>
+                        <li><a href="agreement.html">Rental Agreement</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">For Tenants</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="index.html">Browse Houses</a></li>
+                        <li><a href="tenant-registration.html">Tenant Registration</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-3 text-center text-sm-start">
+                <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            </div>
+        </div>
     </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

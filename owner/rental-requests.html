@@ -1,65 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rental Requests - House Rental Management System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental Requests - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
 
-<h1>Ethiopia House Rental Management System </h1>
- 
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ownerNavbar" aria-controls="ownerNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-<p>
-  <a href="dashboard.html">Dashboard</a> |
-  <a href="manage-listings.html">Manage Listings</a> |
-  <a href="rental-requests.html">Rental Requests</a> |
-  <a href="my-tenants.html">My Tenants</a> |
-  <a href="report-user.html">Report User</a> |
-<<<<<<< HEAD
-   <a href="../signin.html">Sign Out</a>
-=======
-  <a href="view-agreement.html">View Agreement</a> |
-  <a href="../faq.html">FAQ</a> |
-  <a href="contact-us.html">Contact Us</a>
->>>>>>> f25d3e421fb8ae85eb9f933f627a641711c835d9
-</p>
-<hr>
+                <div class="collapse navbar-collapse" id="ownerNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="manage-listings.html">Manage Listings</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="rental-requests.html">Rental Requests</a></li>
+                        <li class="nav-item"><a class="nav-link" href="my-tenants.html">My Tenants</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="report-user.html">Report User</a></li>
+                                <li><a class="dropdown-item" href="view-agreement.html">View Agreement</a></li>
+                                <li><a class="dropdown-item" href="faq-terms.html">FAQ &amp; Terms</a></li>
+                                <li><a class="dropdown-item" href="../contact-us.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-<h2>Approve or Reject Request</h2>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <a class="d-inline-block mb-3" href="dashboard.html">&larr; Back to dashboard</a>
+            <h1 class="h3 fw-bold mb-4">Approve or Reject Request</h1>
 
-<table border="1" cellpadding="5">
-  <tr>
-    <th>Request ID</th><th>Tenant</th><th>House</th><th>Date</th><th>Status</th><th>Action</th>
-  </tr>
-  <tr>
-    <td>R-101</td><td>Abebe Kebede</td><td>H-001</td><td>2026-11-10</td><td>Pending</td>
-    <td>
-      <form action="#">
-        <input type="hidden" name="request_id" value="R-101">
-        <button type="submit" name="action" value="approve">Approve</button>
-        <button type="submit" name="action" value="reject">Reject</button>
-      </form>
-    </td>
-  </tr>
-  <tr>
-    <td>R-102</td><td>Marta Tesfaye</td><td>H-002</td><td>2026-11-12</td><td>Pending</td>
-    <td>
-      <form action="#">
-        <input type="hidden" name="request_id" value="R-102">
-        <button type="submit" name="action" value="approve">Approve</button>
-        <button type="submit" name="action" value="reject">Reject</button>
-      </form>
-    </td>
-  </tr>
-</table>
+            <div class="table-card p-3">
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Request ID</th><th>Tenant</th><th>House</th><th>Date</th><th>Status</th><th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>R-102</td><td>Abebe Kebede</td><td>H-004</td><td>2026-11-12</td>
+                                <td><span class="badge text-bg-warning">Pending</span></td>
+                                <td>
+                                    <form action="#" method="post" class="d-flex gap-2">
+                                        <input type="hidden" name="request_id" value="R-102">
+                                        <button type="submit" name="action" value="approve" class="btn btn-brand btn-sm">Approve</button>
+                                        <button type="submit" name="action" value="reject" class="btn btn-outline-danger btn-sm">Reject</button>
+                                    </form>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>R-103</td><td>Marta Tesfaye</td><td>H-002</td><td>2026-11-15</td>
+                                <td><span class="badge text-bg-warning">Pending</span></td>
+                                <td>
+                                    <form action="#" method="post" class="d-flex gap-2">
+                                        <input type="hidden" name="request_id" value="R-103">
+                                        <button type="submit" name="action" value="approve" class="btn btn-brand btn-sm">Approve</button>
+                                        <button type="submit" name="action" value="reject" class="btn btn-outline-danger btn-sm">Reject</button>
+                                    </form>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
 
-<hr>
-<p>
-  <a href="view-agreement.html">View Agreement</a> |
-  <a href="../faq.html">Read FAQ</a> |
-  <a href="contact-us.html">Contact Us</a>
-</p>
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <div class="d-flex gap-3">
+                <a href="view-agreement.html">View Agreement</a>
+                <a href="../faq.html">Read FAQ</a>
+                <a href="../contact-us.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
 
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -1,53 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>profile</title>
-    </head>
-    <body>
-                <h1>Ethiopia House Rental </h1>
-        <ul>
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="dashboard.html">Dashboard</a></li>
-            <li><a href="requests.html">My Requests</a></li>
-            <li><a href="rental-agreement.html">Rental Agreement</a></li>
-            <li><a href="../signin.html">Sign Out</a></li>
-        </ul>
-        <hr>
-        <h2>Welcome back, Abebe Kebede!</h2>
-            <img src="img/Abebe.jpg" alt="Abebe Kebede" width="200px" height="200px">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenant Dashboard - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
 
-        <table>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#tenantNavbar" aria-controls="tenantNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-            <caption>Profile Information</caption>
-            </tr>
-            <tr>
-                <td>Name:</td>
-                <td>Abebe Kebede</td>
-            </tr>
-            <tr>
-                <td>Email:</td>
-                <td>abebe.kebede@example.com</td>
-            </tr>
-            <tr>
-                <td>Phone:</td>
-                <td>+251 912 345 678</td>
-            </tr>
-        </table>
-        <ul>
-            <li><a href="edit-profile.html">Edit Profile</a></li>
-            <li><a href="change-password.html">Change Password</a></li>
-        </ul>
+                <div class="collapse navbar-collapse" id="tenantNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="requests.html">My Requests</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rental-agreement.html">Rental Agreement</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-        <hr>
-        <footer>
-            <p>
-                &copy; 2026 Ethiopia House Rental |
-                <a href="../contact-us.html">Contact us</a> |
-                <a href="../faq.html">FAQ</a> |
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <h1 class="h3 fw-bold mb-4">Welcome back, Abebe Kebede!</h1>
+
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-md-4">
+                    <div class="summary-card text-center">
+                        <img src="img/Abebe.jpg" alt="Abebe Kebede" class="tenant-avatar mb-3">
+                        <h2 class="h5 fw-bold mb-1">Abebe Kebede</h2>
+                        <p class="text-muted-custom mb-3">Tenant Account</p>
+                        <div class="d-grid gap-2">
+                            <a class="btn btn-brand btn-sm" href="edit-profile.html">Edit Profile</a>
+                            <a class="btn btn-outline-brand btn-sm" href="change-password.html">Change Password</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-8">
+                    <div class="table-card p-3">
+                        <div class="table-responsive">
+                            <table class="table table-bordered align-middle mb-0">
+                                <caption class="caption-top text-muted-custom">Profile Information</caption>
+                                <tbody>
+                                    <tr>
+                                        <th class="table-light w-25">Name:</th>
+                                        <td>Abebe Kebede</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="table-light">Email:</th>
+                                        <td>abebe.kebede@example.com</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="table-light">Phone:</th>
+                                        <td>+251 912 345 678</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <div class="d-flex gap-3">
+                <a href="../contact-us.html">Contact us</a>
+                <a href="../faq.html">FAQ</a>
                 <a href="../term-use.html">Terms of use</a>
-            </p>
-        </footer>
-    </body>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>

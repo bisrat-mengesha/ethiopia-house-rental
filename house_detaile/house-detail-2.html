@@ -4,84 +4,140 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Single Room in Mekanisa - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <header>
-        <h1>Ethiopia House Rental</h1>
-        <nav>
-            <a href="../index.html">Home</a> |
-            <a href="../signin.html">Log In</a> |
-            <a href="../register.html">Register</a> |
-            <a href="../contact-us.html">Contact Us</a>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <div class="d-flex align-items-center gap-2 ms-auto mt-2 mt-lg-0">
+                        <a class="nav-link" href="../index.html">Home</a>
+                        <a class="btn btn-outline-brand btn-sm rounded-pill px-3" href="../register.html">Register</a>
+                        <div class="dropdown">
+                            <button class="btn btn-light border btn-sm rounded-pill px-3 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Menu
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="../signin.html">Log In</a></li>
+                                <li><a class="dropdown-item" href="../contact-us.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </nav>
     </header>
 
-    <hr>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <a class="d-inline-block mb-3" href="../index.html">&larr; Back to houses</a>
 
-    <main>
-        <a href="../index.html">&larr; Back to houses</a>
+            <div class="mb-4">
+                <img src="../owner/HouseOwnerAssets/MyHouse2.png" alt="Single room in Mekanisa, Addis Ababa" class="detail-photo">
+            </div>
 
-        <div>
-            <img src="../owner/HouseOwnerAssets/MyHouse2.png" alt="Single room in Mekanisa, Addis Ababa">
-            <p><strong>Verified listing</strong></p>
-            <h2>Single Room in Mekanisa</h2>
-            <p><strong>25,000 ETB</strong> / month</p>
-            <p>Mekanisa, Addis Ababa</p>
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-lg-7">
+                    <span class="badge rounded-pill text-bg-success mb-2">Verified listing &middot; Available</span>
+                    <h1 class="h2 fw-bold mb-2">Single Room in Mekanisa</h1>
+                    <p class="fs-5 mb-1"><strong>8,000 ETB</strong> / month</p>
+                    <p class="text-muted-custom mb-4">Mekanisa, Addis Ababa</p>
 
-            <dl>
-                <div><dt>Property type</dt><dd>Single Room</dd></div>
-                <div><dt>Bedrooms</dt><dd>1</dd></div>
-                <div><dt>Bathrooms</dt><dd>1</dd></div>
-                <div><dt>Area</dt><dd>70 m²</dd></div>
-            </dl>
+                    <div class="content-box mb-4">
+                        <dl class="row g-2 mb-3">
+                            <div class="col-6 col-sm-3"><dt class="text-muted-custom fw-normal small">Property type</dt><dd class="fw-bold mb-0">Single Room</dd></div>
+                            <div class="col-6 col-sm-3"><dt class="text-muted-custom fw-normal small">Bedrooms</dt><dd class="fw-bold mb-0">1</dd></div>
+                            <div class="col-6 col-sm-3"><dt class="text-muted-custom fw-normal small">Bathrooms</dt><dd class="fw-bold mb-0">1</dd></div>
+                            <div class="col-6 col-sm-3"><dt class="text-muted-custom fw-normal small">Area</dt><dd class="fw-bold mb-0">70 m²</dd></div>
+                        </dl>
 
-            <h3>About this house</h3>
-            <p>A clean furnished room in a quiet residential area with easy access to the city.</p>
+                        <h2 class="h5 fw-bold mt-4 mb-2">About this house</h2>
+                        <p class="mb-4">A clean furnished room in a quiet residential area with easy access to the city.</p>
 
-            <h3>Features</h3>
-            <ul>
-                <li>Furnished</li>
-                <li>Shared kitchen</li>
-                <li>Private bathroom</li>
-                <li>Public transport nearby</li>
-            </ul>
+                        <h2 class="h5 fw-bold mb-2">Features</h2>
+                        <ul class="mb-0">
+                            <li>Furnished</li>
+                            <li>Shared kitchen</li>
+                            <li>Private bathroom</li>
+                            <li>Public transport nearby</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-5">
+                    <section class="request-box">
+                        <h2 class="h4 fw-bold mb-1">Interested in this house?</h2>
+                        <p class="text-muted-custom mb-4">Send a request or ask the owner a question before applying.</p>
+
+                        <form action="#" method="post">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold" for="full-name">Full name:</label>
+                                <input class="form-control" type="text" id="full-name" name="name" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold" for="phone">Phone number:</label>
+                                <input class="form-control" type="tel" id="phone" name="phone" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold" for="move-date">Preferred move-in date:</label>
+                                <input class="form-control" type="date" id="move-date" name="move_date">
+                            </div>
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-brand">Send Request</button>
+                            </div>
+                        </form>
+                    </section>
+                </div>
+            </div>
         </div>
-
-        <section>
-            <h2>Interested in this house?</h2>
-            <p>Send a request or ask the owner a question before applying.</p>
-
-            <form action="#" method="get">
-                <p>
-                    <label for="full-name">Full name:</label><br>
-                    <input type="text" id="full-name" name="name" required>
-                </p>
-                <p>
-                    <label for="phone">Phone number:</label><br>
-                    <input type="tel" id="phone" name="phone" required>
-                </p>
-                <p>
-                    <label for="move-date">Preferred move-in date:</label><br>
-                    <input type="date" id="move-date" name="move_date">
-                </p>
-                <p>
-                    <label for="message">Message:</label><br>
-                    <textarea id="message" name="message" rows="5" required
-                              placeholder="Introduce yourself and ask your question or explain your application"></textarea>
-                </p>
-                <button type="submit">Send Request</button>
-            </form>
-        </section>
     </main>
 
-    <hr>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom">
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">Support</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="../faq.html">FAQ</a></li>
+                        <li><a href="../contact-us.html">Contact Us</a></li>
+                        <li><a href="../term-use.html">Terms of Use</a></li>
+                    </ul>
+                </div>
 
-    <footer>
-        <p>
-            &copy; 2026 Ethiopia House Rental |
-            <a href="../contact-us.html">Contact Us</a> |
-            <a href="../term-use.html">Terms of Use</a>
-        </p>
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">For Owners</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="../owner-registration.html">Owner Registration</a></li>
+                        <li><a href="../agreement.html">Rental Agreement</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h3 class="site-footer-heading">For Tenants</h3>
+                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                        <li><a href="../index.html">Browse Houses</a></li>
+                        <li><a href="../tenant-registration.html">Tenant Registration</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-3 text-center text-sm-start">
+                <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            </div>
+        </div>
     </footer>
+
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

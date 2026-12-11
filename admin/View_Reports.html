@@ -1,155 +1,257 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>System Reports</title>
+    <title>Reports - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
     <header>
-        <h1>House Rental Management System</h1>
-        <h2>System Reports</h2>
-        <p>Administrator Panel</p>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNavbar" aria-controls="adminNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="adminNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="Administrator_Panel.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Admin_Dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="ManageUsers.html">Manage Users</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Verify_Listings.html">Verify Listings</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="View_Reports.html">Reports</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="Administrator_Panel.html">Home</a></li>
-            <li><a href="Admin_Dashboard.html">Dashboard</a></li>
-            <li><a href="ManageUsers.html">Manage Users</a></li>
-            <li><a href="Verify_Listings.html">Verify Listings</a></li>
-            <li><a href="View_Reports.html">View Reports</a></li>
-        </ul>
-    </nav>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <a class="d-inline-block mb-3" href="Administrator_Panel.html">&larr; Back to admin panel</a>
+            <h1 class="h3 fw-bold mb-1">Reports</h1>
+            <p class="text-muted-custom mb-4">View and monitor reports about the activities of the rental management system.</p>
 
-    <main>
+            <section class="content-box mb-4">
+                <h2 class="h5 fw-bold mb-3">Report Selection</h2>
+                <form action="#" method="get">
+                    <div class="row g-3 align-items-end">
+                        <div class="col-12 col-md-3">
+                            <label class="form-label fw-semibold" for="report-type">Select Report Type:</label>
+                            <select class="form-select" id="report-type" name="report-type">
+                                <option value="">Choose Report</option>
+                                <option value="users">Users Report</option>
+                                <option value="listings">House Listings Report</option>
+                                <option value="requests">Rental Requests Report</option>
+                                <option value="complaints">Complaints Report</option>
+                            </select>
+                        </div>
 
-        <h2>Generate System Reports</h2>
-        <p>View and monitor reports about the activities of the rental management system.</p>
+                        <div class="col-12 col-md-3">
+                            <label class="form-label fw-semibold" for="from-date">From Date:</label>
+                            <input class="form-control" type="date" id="from-date" name="from-date">
+                        </div>
 
-        <section>
-            <h3>Report Selection</h3>
+                        <div class="col-12 col-md-3">
+                            <label class="form-label fw-semibold" for="to-date">To Date:</label>
+                            <input class="form-control" type="date" id="to-date" name="to-date">
+                        </div>
 
-            <form action="#" method="get">
+                        <div class="col-12 col-md-3">
+                            <label class="form-label fw-semibold" for="period">Report Period:</label>
+                            <select class="form-select" id="period" name="period">
+                                <option value="">Select Period</option>
+                                <option value="weekly">Weekly</option>
+                                <option value="monthly">Monthly</option>
+                                <option value="custom">Custom Date Range</option>
+                            </select>
+                        </div>
 
-                <p>
-                    <label for="report-type">Select Report Type:</label>
-                    <select id="report-type" name="report-type">
-                        <option value="">Choose Report</option>
-                        <option value="users">Users Report</option>
-                        <option value="listings">House Listings Report</option>
-                        <option value="requests">Rental Requests Report</option>
-                        <option value="payments">Payments Report</option>
-                        <option value="complaints">Complaints Report</option>
-                    </select>
-                </p>
+                        <div class="col-12 d-flex gap-2">
+                            <button type="submit" class="btn btn-brand btn-sm">Generate Report</button>
+                            <button type="reset" class="btn btn-light border btn-sm">Clear Form</button>
+                        </div>
+                    </div>
+                </form>
+            </section>
 
-                <p>
-                    <label for="from-date">From Date:</label>
-                    <input type="date" id="from-date" name="from-date">
-                </p>
+            <section class="mb-4">
+                <h2 class="h5 fw-bold mb-3">System Activity Summary</h2>
+                <div class="table-card p-3">
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Activity</th>
+                                    <th>Description</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>User Registration</td>
+                                    <td>New users registered in the system.</td>
+                                </tr>
+                                <tr>
+                                    <td>House Listings</td>
+                                    <td>New properties submitted by house owners.</td>
+                                </tr>
+                                <tr>
+                                    <td>Listing Verification</td>
+                                    <td>House listings approved or rejected by administrators.</td>
+                                </tr>
+                                <tr>
+                                    <td>User Complaints</td>
+                                    <td>Complaints and reports submitted by users.</td>
+                                </tr>
+                                <tr>
+                                    <td>Account Management</td>
+                                    <td>User accounts suspended or reactivated.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
 
-                <p>
-                    <label for="to-date">To Date:</label>
-                    <input type="date" id="to-date" name="to-date">
-                </p>
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <section class="summary-card">
+                        <h2 class="h5 fw-bold mb-3">Available Reports</h2>
+                        <dl class="mb-0">
+                            <dt><strong>Users Report</strong></dt>
+                            <dd class="text-muted-custom">Displays registered tenants, house owners, and account statuses.</dd>
 
-                <p>
-                    <label for="period">Report Period:</label>
-                    <select id="period" name="period">
-                        <option value="">Select Period</option>
-                        <option value="weekly">Weekly</option>
-                        <option value="monthly">Monthly</option>
-                        <option value="custom">Custom Date Range</option>
-                    </select>
-                </p>
+                            <dt><strong>House Listings Report</strong></dt>
+                            <dd class="text-muted-custom">Displays submitted houses, approved listings, pending listings, and rejected listings.</dd>
 
-                <button type="submit">Generate Report</button>
-                <button type="reset">Clear Form</button>
+                            <dt><strong>Rental Requests Report</strong></dt>
+                            <dd class="text-muted-custom">Displays rental requests submitted by tenants and their current statuses.</dd>
 
-            </form>
-        </section>
+                            <dt><strong>Complaints Report</strong></dt>
+                            <dd class="text-muted-custom mb-0">Displays complaints and reported houses submitted by users.</dd>
+                        </dl>
+                    </section>
+                </div>
 
-        <section>
-            <h3>Available Reports</h3>
+                <div class="col-12 col-md-6">
+                    <section class="summary-card">
+                        <h2 class="h5 fw-bold mb-3">Report Management Guidelines</h2>
+                        <ol class="mb-0 d-grid gap-1">
+                            <li>Select the report category you want to review.</li>
+                            <li>Choose the required date range.</li>
+                            <li>Generate the report.</li>
+                            <li>Review the report information carefully.</li>
+                            <li>Use the information to monitor system activities.</li>
+                        </ol>
+                    </section>
+                </div>
+            </div>
 
-            <dl>
-                <dt><strong>Users Report</strong></dt>
-                <dd>Displays registered tenants, house owners, and account statuses.</dd>
+            <section class="mt-4 mb-4">
+                <h2 class="h5 fw-bold mb-3">Reported Users</h2>
+                <div class="table-card p-3">
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Report ID</th>
+                                    <th>Reported By</th>
+                                    <th>Reported Landlord or Organization</th>
+                                    <th>Reason</th>
+                                    <th>Date Submitted</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>R-001</td>
+                                    <td>Abebe Kebede</td>
+                                    <td>Dawit Bekele</td>
+                                    <td>Inappropriate behavior</td>
+                                    <td>2026-10-15</td>
+                                    <td>
+                                        <span class="badge text-bg-warning me-2">Pending</span>
+                                        <input class="btn btn-brand btn-sm" type="button" name="status" value="Verify">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>R-002</td>
+                                    <td>Hana Tesfaye</td>
+                                    <td>Selamawit Mekonnen</td>
+                                    <td>Property damage</td>
+                                    <td>2026-10-20</td>
+                                    <td>
+                                        <span class="badge text-bg-warning me-2">Pending</span>
+                                        <input class="btn btn-brand btn-sm" type="button" name="status" value="Verify">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>R-003</td>
+                                    <td>Meron Alemu</td>
+                                    <td>Addis Realty Group</td>
+                                    <td>Use of a fake photo</td>
+                                    <td>2026-10-25</td>
+                                    <td>
+                                        <span class="badge text-bg-success me-2">Resolved</span>
+                                        <input class="btn btn-outline-brand btn-sm" type="button" name="status" value="view decision">
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
 
-                <dt><strong>House Listings Report</strong></dt>
-                <dd>Displays submitted houses, approved listings, pending listings, and rejected listings.</dd>
-
-                <dt><strong>Rental Requests Report</strong></dt>
-                <dd>Displays rental requests submitted by tenants and their current statuses.</dd>
-
-                <dt><strong>Payments Report</strong></dt>
-                <dd>Displays payment records and payment totals.</dd>
-
-                <dt><strong>Complaints Report</strong></dt>
-                <dd>Displays complaints and reported houses submitted by users.</dd>
-            </dl>
-        </section>
-
-        <section>
-            <h3>System Activity Summary</h3>
-
-            <table border="1">
-                <thead>
-                    <tr>
-                        <th>Activity</th>
-                        <th>Description</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>User Registration</td>
-                        <td>New users registered in the system.</td>
-                    </tr>
-
-                    <tr>
-                        <td>House Listings</td>
-                        <td>New properties submitted by house owners.</td>
-                    </tr>
-
-                    <tr>
-                        <td>Listing Verification</td>
-                        <td>House listings approved or rejected by administrators.</td>
-                    </tr>
-
-                    <tr>
-                        <td>User Complaints</td>
-                        <td>Complaints and reports submitted by users.</td>
-                    </tr>
-
-                    <tr>
-                        <td>Account Management</td>
-                        <td>User accounts suspended or reactivated.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <section>
-            <h3>Report Management Guidelines</h3>
-
-            <ol>
-                <li>Select the report category you want to review.</li>
-                <li>Choose the required date range.</li>
-                <li>Generate the report.</li>
-                <li>Review the report information carefully.</li>
-                <li>Use the information to monitor system activities.</li>
-            </ol>
-        </section>
-
+            <section>
+                <h2 class="h5 fw-bold mb-1">Reported Houses</h2>
+                <p class="text-muted-custom mb-3">Review houses reported by tenants or other users.</p>
+                <div class="table-card p-3">
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Report ID</th>
+                                    <th>Listing ID</th>
+                                    <th>Reported By</th>
+                                    <th>Report Reason</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>R001</td>
+                                    <td>H-001</td>
+                                    <td>Tenant U002</td>
+                                    <td>Incorrect property information</td>
+                                    <td><span class="badge text-bg-warning">Pending Review</span></td>
+                                </tr>
+                                <tr>
+                                    <td>R002</td>
+                                    <td>H-003</td>
+                                    <td>Tenant U003</td>
+                                    <td>Suspected fake listing</td>
+                                    <td><span class="badge text-bg-secondary">Under Review</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
 
-    <footer>
-        <p>House Rental Management System - Admin Section</p>
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <p class="mb-0">House Rental Management System - Admin Section</p>
+        </div>
     </footer>
 
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

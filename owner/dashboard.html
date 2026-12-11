@@ -1,103 +1,201 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dashboard - House Rental Management System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Dashboard - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
 
-<h1>Ethiopia House Rental Management System </h1>
-<p> </p>
-  <a href="../signin.html"></a></p>
-  
-  
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ownerNavbar" aria-controls="ownerNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-<p>
-  <a href="dashboard.html">Dashboard</a> |
-  <a href="manage-listings.html">Manage Listings</a> |
-  <a href="rental-requests.html">Rental Requests</a> |
-  <a href="my-tenants.html">My Tenants</a> |
-  <a href="report-user.html">Report User</a> |
-  <a href="view-agreement.html">View Agreement</a> |
-<<<<<<< HEAD
- 
-  <a href="contact-us.html">Contact Us</a> |
-  <a href=" ">Sign Out</a>
-=======
-  <a href="../faq.html">FAQ</a> |
-  <a href="contact-us.html">Contact Us</a>
->>>>>>> f25d3e421fb8ae85eb9f933f627a641711c835d9
-</p>
-<hr>
+                <div class="collapse navbar-collapse" id="ownerNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="manage-listings.html">Manage Listings</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rental-requests.html">Rental Requests</a></li>
+                        <li class="nav-item"><a class="nav-link" href="my-tenants.html">My Tenants</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="report-user.html">Report User</a></li>
+                                <li><a class="dropdown-item" href="view-agreement.html">View Agreement</a></li>
+                                <li><a class="dropdown-item" href="faq-terms.html">FAQ &amp; Terms</a></li>
+                                <li><a class="dropdown-item" href="../contact-us.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-<h2>👋 Welcome back, Dereje Kebede!</h2> 
-<h2> House Owner Profile Picture</h2>
-<img src="HouseOwnerAssets/HouseOwnerImage.png" width="300px" height="200px">
-<h3>House Owner Dashboard</h3>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <h1 class="h3 fw-bold mb-1">Welcome back, Dereje Kebede!</h1>
+            <p class="text-muted-custom mb-4">House Owner Dashboard</p>
 
-<ul>
-  <li><a href="manage-listings.html"><button>Manage Listings</button></a> - add, edit or delete your houses</li> <br>
-  <li><a href="rental-requests.html"><button>Accept or Reject Requests</button> </a>  respond to tenant requests</li> <br>
-  <li><a href="my-tenants.html"><button>View My Tenants</button></a> - see who is renting from you</li> <br>
-  <li><a href="report-user.html"><button>Report User</button></a> - report a problem tenant</li>
-</ul>
+            <div class="row g-4 mb-5 align-items-stretch">
+                <div class="col-12 col-md-4">
+                    <div class="summary-card text-center">
+                        <img src="HouseOwnerAssets/HouseOwnerImage.png" alt="Dereje Kebede" class="img-fluid rounded-4 mb-3">
+                        <h2 class="h6 fw-bold mb-0">Dereje Kebede</h2>
+                    </div>
+                </div>
 
-<h2>My Houses To Rent</h2>
-<table border="1" cellpadding="5">
-  <tr>
-    <th>House Image</th>
-    <th>Location</th>
-    <th>Type</th>
-    <th>Rent(ETB)</th>
-    <th>Status</th>
-    <th>Action</th>
-  </tr>
-  <tr>
-    <td><img src="HouseOwnerAssets/MyHouse1.png" width="80px" height="70px"> </td>
-    <td >Bole,Addis Ababa</td>
-    <td>Apartment</td>
-    <td>12,000</td>
-    <td><button>Avaliable</button></td>
-    <td><button>Edit</button>  <button>Delete</button></td>
-  </tr>
+                <div class="col-12 col-md-8">
+                    <div class="row g-3 h-100">
+                        <div class="col-12 col-sm-6">
+                            <div class="summary-card d-flex flex-column justify-content-between">
+                                <div>
+                                    <h3 class="h6 fw-bold">Manage Listings</h3>
+                                    <p class="text-muted-custom small mb-3">add, edit or delete your houses</p>
+                                </div>
+                                <a class="btn btn-brand btn-sm" href="manage-listings.html">Manage Listings</a>
+                            </div>
+                        </div>
 
-   <tr>
-    <td><img src="HouseOwnerAssets/MyHouse2.png" width="80px" height="70px"></td>
-    <td>Mekanisa,Addis Ababa</td>
-    <td>Single Room</td>
-    <td>25,000</td>
-    <td><button>Avaliable</button></td>
-    <td><button>Edit</button>  <button>Delete</button></td>
-  </tr>
+                        <div class="col-12 col-sm-6">
+                            <div class="summary-card d-flex flex-column justify-content-between">
+                                <div>
+                                    <h3 class="h6 fw-bold">Accept or Reject Requests</h3>
+                                    <p class="text-muted-custom small mb-3">respond to tenant requests</p>
+                                </div>
+                                <a class="btn btn-brand btn-sm" href="rental-requests.html">Accept or Reject Requests</a>
+                            </div>
+                        </div>
 
-   <tr>
-    <td><img src="HouseOwnerAssets/MyHouse3.png" width="80px" height="70px"></td>
-    <td>plassa,Addis Ababa</td>
-    <td>Apartment</td>
-    <td>60,000</td>
-    <td><button>Avaliable</button></td>
-    <td><button>Edit</button>  <button>Delete</button></td>
-  </tr>
+                        <div class="col-12 col-sm-6">
+                            <div class="summary-card d-flex flex-column justify-content-between">
+                                <div>
+                                    <h3 class="h6 fw-bold">View My Tenants</h3>
+                                    <p class="text-muted-custom small mb-3">see who is renting from you</p>
+                                </div>
+                                <a class="btn btn-outline-brand btn-sm" href="my-tenants.html">View My Tenants</a>
+                            </div>
+                        </div>
 
-   <tr>
-    <td><img src="HouseOwnerAssets/MyHouse4.png" width="80px" height="70px"></td>
-    <td>Sarebet,Addis Ababa</td>
-    <td>Apartment</td>
-    <td>15,000</td>
-    <td><button>Occupied</button></td>
-    <td><button>Edit</button>  <button>Delete</button></td>
-  </tr>
-</table>
+                        <div class="col-12 col-sm-6">
+                            <div class="summary-card d-flex flex-column justify-content-between">
+                                <div>
+                                    <h3 class="h6 fw-bold">Report User</h3>
+                                    <p class="text-muted-custom small mb-3">report a problem tenant</p>
+                                </div>
+                                <a class="btn btn-outline-brand btn-sm" href="report-user.html">Report User</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-<hr>
-<p>
-  <a href="view-agreement.html">View Agreement</a> |
-  <a href="../faq.html">Read FAQ</a> |
-  <a href="contact-us.html">Contact Us</a>
-</p>
+            <h2 class="h4 fw-bold mb-3">My Houses To Rent</h2>
+            <div class="table-card p-3">
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>House Image</th>
+                                <th>Location</th>
+                                <th>Type</th>
+                                <th>Rent(ETB)</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><img src="HouseOwnerAssets/MyHouse1.png" alt="Bole, Addis Ababa" class="owner-thumb"></td>
+                                <td>Bole, Addis Ababa</td>
+                                <td>Apartment</td>
+                                <td>12,000</td>
+                                <td><span class="badge text-bg-secondary">Rented</span></td>
+                                <td>
+                                    <button type="button" class="btn btn-outline-brand btn-sm me-1">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><img src="HouseOwnerAssets/MyHouse2.png" alt="Mekanisa, Addis Ababa" class="owner-thumb"></td>
+                                <td>Mekanisa, Addis Ababa</td>
+                                <td>Single Room</td>
+                                <td>8,000</td>
+                                <td><span class="badge text-bg-success">Available</span></td>
+                                <td>
+                                    <button type="button" class="btn btn-outline-brand btn-sm me-1">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><img src="HouseOwnerAssets/MyHouse3.png" alt="Piassa, Addis Ababa" class="owner-thumb"></td>
+                                <td>Piassa, Addis Ababa</td>
+                                <td>Apartment</td>
+                                <td>60,000</td>
+                                <td><span class="badge text-bg-secondary">Rented</span></td>
+                                <td>
+                                    <button type="button" class="btn btn-outline-brand btn-sm me-1">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><img src="HouseOwnerAssets/MyHouse4.png" alt="Sarbet, Addis Ababa" class="owner-thumb"></td>
+                                <td>Sarbet, Addis Ababa</td>
+                                <td>House</td>
+                                <td>35,000</td>
+                                <td><span class="badge text-bg-success">Available</span></td>
+                                <td>
+                                    <button type="button" class="btn btn-outline-brand btn-sm me-1">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><img src="HouseOwnerAssets/MyHouse5.png" alt="CMC, Addis Ababa" class="owner-thumb"></td>
+                                <td>CMC, Addis Ababa</td>
+                                <td>Compound house</td>
+                                <td>45,000</td>
+                                <td><span class="badge text-bg-success">Available</span></td>
+                                <td>
+                                    <button type="button" class="btn btn-outline-brand btn-sm me-1">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><img src="HouseOwnerAssets/MyHouse6.png" alt="Kazanchis, Addis Ababa" class="owner-thumb"></td>
+                                <td>Kazanchis, Addis Ababa</td>
+                                <td>Villa</td>
+                                <td>75,000</td>
+                                <td><span class="badge text-bg-success">Available</span></td>
+                                <td>
+                                    <button type="button" class="btn btn-outline-brand btn-sm me-1">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
 
-<p>Copyright <b>&copy; 2026   EthiopiaHouseRentalManagementSystem. All Rights Reserved.</b></p>
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <div class="d-flex gap-3">
+                <a href="view-agreement.html">View Agreement</a>
+                <a href="../faq.html">Read FAQ</a>
+                <a href="../contact-us.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
 
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

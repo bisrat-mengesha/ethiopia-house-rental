@@ -1,54 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>My Requests</title>
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Requests - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
 <body>
-     <h1>Ethiopia House Rental </h1>
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
 
-        <ul>
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="dashboard.html">Dashboard</a></li>
-            <li><a href="requests.html">Request a house</a></li>
-            <li><a href="requests.html">My requests</a></li>
-            <li><a href="../signin.html">Sign out</a></li>
-        </ul>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#tenantNavbar" aria-controls="tenantNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-        <hr>
-        <caption>Request Information</caption>
-    <table border="1" cellpadding="6">
+                <div class="collapse navbar-collapse" id="tenantNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="requests.html">My Requests</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rental-agreement.html">Rental Agreement</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-        <tr>
-            <th>Request ID</th>
-           <th>Date</th>
-            <th>House</th>
-            <th>Status</th>
-        </tr>
-        <tr>
-            <td>R-101</td>
-            <td>2026-11-10</td>
-            <td>3-bedroom family home</td>
-            <td>Pending <input type="button" id="cancel-btn" value="Cancel"></td>
-        </tr>
-        <tr>
-            <td>R-102</td>
-            <td>2026-11-12</td>
-            <td>2-bedroom apartment</td>
-            <td>Approved</td>
-        </tr>
-    </table>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <a class="d-inline-block mb-3" href="dashboard.html">&larr; Back to dashboard</a>
+            <h1 class="h3 fw-bold mb-4">My Requests</h1>
 
-    <hr>
-    <footer>
-        <p>
-            &copy; 2026 Ethiopia House Rental |
-            <a href="../contact-us.html">Contact us</a> |
-            <a href="../faq.html">FAQ</a> |
-            <a href="../term-use.html">Terms of use</a>
-        </p>
+            <div class="table-card p-3">
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle mb-0">
+                        <caption class="caption-top text-muted-custom">Request Information</caption>
+                        <thead class="table-light">
+                            <tr>
+                                <th>Request ID</th>
+                                <th>Date</th>
+                                <th>House</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>R-101</td>
+                                <td>2026-11-10</td>
+                                <td>Modern Apartment in Bole (H-001)</td>
+                                <td><span class="badge text-bg-success">Approved</span></td>
+                            </tr>
+                            <tr>
+                                <td>R-102</td>
+                                <td>2026-11-12</td>
+                                <td>Family House in Sarbet (H-004)</td>
+                                <td>
+                                    <span class="badge text-bg-warning me-2">Pending</span>
+                                    <input class="btn btn-outline-danger btn-sm" type="button" id="cancel-btn" value="Cancel">
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <div class="d-flex gap-3">
+                <a href="../contact-us.html">Contact us</a>
+                <a href="../faq.html">FAQ</a>
+                <a href="../term-use.html">Terms of use</a>
+            </div>
+        </div>
     </footer>
 
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

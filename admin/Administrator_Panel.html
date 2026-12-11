@@ -1,66 +1,106 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Panel - House Rental Management System</title>
+    <title>Administrator Panel - Ethiopia House Rental</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
     <header>
-        <h1>House Rental Management System</h1>
-        <h2>Administrator Panel</h2>
-        <p>Welcome to the Administration Section</p>
+        <nav class="navbar navbar-expand-lg site-navbar py-3">
+            <div class="container">
+                <a class="site-brand" href="../index.html">Ethiopia House Rental</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNavbar" aria-controls="adminNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="adminNavbar">
+                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="Administrator_Panel.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Admin_Dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="ManageUsers.html">Manage Users</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Verify_Listings.html">Verify Listings</a></li>
+                        <li class="nav-item"><a class="nav-link" href="View_Reports.html">Reports</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../signin.html">Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
     </header>
 
-    <nav>
-        <h3>Admin Navigation</h3>
-        <ul>
-            <li><a href="Administrator_Panel.html">Home</a></li>
-            <li><a href="Admin_Dashboard.html">Dashboard</a></li>
-            <li><a href="ManageUsers.html">Manage Users</a></li>
-            <li><a href="Verify_Listings.html">Verify Listings</a></li>
-            <li><a href="View_Reports.html">View Reports</a></li>
-        </ul>
-    </nav>
+    <main class="py-4 py-md-5">
+        <div class="container">
+            <div class="mb-4">
+                <h1 class="h3 fw-bold mb-1">Administrator Panel</h1>
+                <p class="text-muted-custom mb-0">
+                    The Admin Panel helps administrators manage users,
+                    verify house listings, monitor system activities,
+                    and view reports.
+                </p>
+            </div>
 
-    <main>
-        <h2>Admin Home</h2>
-        <p>
-            The Admin Panel helps administrators manage users,
-            verify house listings, monitor system activities,
-            and view reports.
-        </p>
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <section class="summary-card d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="h5 fw-bold mb-2">Dashboard Management</h2>
+                            <p class="text-muted-custom mb-3">Monitor the overall activities and statistics of the system.</p>
+                        </div>
+                        <div>
+                            <a class="btn btn-brand btn-sm" href="Admin_Dashboard.html">Open Dashboard</a>
+                        </div>
+                    </section>
+                </div>
 
-        <section>
-            <h3>Dashboard Management</h3>
-            <p>Monitor the overall activities and statistics of the system.</p>
-            <a href="Admin_Dashboard.html">Open Dashboard</a>
-        </section>
+                <div class="col-12 col-md-6">
+                    <section class="summary-card d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="h5 fw-bold mb-2">User Management</h2>
+                            <p class="text-muted-custom mb-3">View and manage tenant and house owner accounts.</p>
+                        </div>
+                        <div>
+                            <a class="btn btn-brand btn-sm" href="ManageUsers.html">Manage Users</a>
+                        </div>
+                    </section>
+                </div>
 
-        <section>
-            <h3>User Management</h3>
-            <p>View and manage tenant and house owner accounts.</p>
-            <a href="ManageUsers.html">Manage Users</a>
-        </section>
+                <div class="col-12 col-md-6">
+                    <section class="summary-card d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="h5 fw-bold mb-2">House Listing Verification</h2>
+                            <p class="text-muted-custom mb-3">Review submitted house listings and verify their information.</p>
+                        </div>
+                        <div>
+                            <a class="btn btn-brand btn-sm" href="Verify_Listings.html">Verify Listings</a>
+                        </div>
+                    </section>
+                </div>
 
-        <section>
-            <h3>House Listing Verification</h3>
-            <p>Review submitted house listings and verify their information.</p>
-            <a href="Verify_Listings.html">Verify Listings</a>
-        </section>
-
-        <section>
-            <h3>System Reports</h3>
-            <p>View reports about users, listings, rental requests, and payments.</p>
-            <a href="View_Reports.html">View Reports</a>
-        </section>
+                <div class="col-12 col-md-6">
+                    <section class="summary-card d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="h5 fw-bold mb-2">System Reports</h2>
+                            <p class="text-muted-custom mb-3">View reports about users, listings, rental requests, and payments.</p>
+                        </div>
+                        <div>
+                            <a class="btn btn-brand btn-sm" href="View_Reports.html">View Reports</a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
     </main>
 
-    <footer>
-        <p>House Rental Management System - Admin Section</p>
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
+            <p class="mb-0">House Rental Management System - Admin Section</p>
+        </div>
     </footer>
 
+    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
