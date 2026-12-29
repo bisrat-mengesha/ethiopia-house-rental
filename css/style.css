@@ -294,6 +294,18 @@ a:hover {
     max-width: 680px;
 }
 
+.password-tabs .nav-link {
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+    font-weight: 600;
+}
+
+.password-tabs .nav-link.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--bg-white);
+}
+
 /* ==========================================================
    Readable Text Column (FAQ, Terms, Agreement, Contact)
    ========================================================== */
