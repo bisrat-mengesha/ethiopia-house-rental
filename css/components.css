@@ -42,28 +42,6 @@
     padding: 28px;
 }
 
-/* ==========================================================
-   Area Menus, Summary Cards, Tables (Tenant, Owner, Admin)
-   ========================================================== */
-.area-menu {
-    border-bottom: 1px solid var(--border-color);
-    padding-bottom: 10px;
-    margin-bottom: 24px;
-}
-
-.area-menu .nav-link {
-    color: var(--gray-color);
-    font-weight: 500;
-    border-radius: 999px;
-    padding: 6px 14px;
-}
-
-.area-menu .nav-link:hover,
-.area-menu .nav-link.active {
-    background-color: var(--primary-light);
-    color: var(--primary-color);
-}
-
 .summary-card {
     background-color: var(--bg-white);
     border: 1px solid var(--border-color);
@@ -77,32 +55,33 @@
     border: 1px solid var(--border-color);
     border-radius: 14px;
     overflow: hidden;
-    padding: 0 !important;
+    padding: 0;
 }
 
-/* Remove outer and vertical borders from tables inside .table-card */
-.table-card .table {
+/* Keep table borders inside the card and remove its outer edges. */
+.table-card table {
     margin-bottom: 0;
 }
 
-.table-card .table caption {
+.table-card caption {
     padding: 0.75rem 1rem 0.5rem;
 }
 
-.table-card .table > :not(caption) > * > * {
-    border-left-width: 0;
-    border-right-width: 0;
+.table-card th,
+.table-card td {
+    border-left: 0;
+    border-right: 0;
     border-color: var(--border-color);
     padding: 0.75rem 1rem;
 }
 
-.table-card .table > thead > tr > th,
-.table-card .table > tbody:first-child > tr:first-child > * {
-    border-top-width: 0;
+.table-card thead th,
+.table-card tbody:first-child tr:first-child > * {
+    border-top: 0;
 }
 
-.table-card .table > tbody > tr:last-child > * {
-    border-bottom-width: 0;
+.table-card tbody tr:last-child > * {
+    border-bottom: 0;
 }
 
 .owner-thumb {
