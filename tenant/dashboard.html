@@ -40,7 +40,7 @@
                         <h2 class="h5 fw-bold mb-1">Abebe Kebede</h2>
                         <p class="text-muted-custom mb-3">Tenant Account</p>
                         <div class="d-grid gap-2">
-                            <a class="btn btn-brand btn-sm" href="edit-profile.html">Edit Profile</a>
+                            <button class="btn btn-brand btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#profileEditor" aria-expanded="false" aria-controls="profileEditor">Edit Profile</button>
                             <a class="btn btn-outline-brand btn-sm" href="../password-help.html#change-password">Change Password</a>
                         </div>
                     </div>
@@ -70,6 +70,34 @@
                     </div>
                 </div>
             </div>
+
+            <section class="collapse mt-4" id="profileEditor" aria-labelledby="profileEditorHeading">
+                <div class="auth-card auth-card-wide">
+                    <h2 class="h4 fw-bold mb-4" id="profileEditorHeading">Edit Profile</h2>
+                    <form action="dashboard.html" method="post" enctype="multipart/form-data">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="profile-name">Name:</label>
+                            <input class="form-control" type="text" id="profile-name" name="name" value="Abebe Kebede">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="profile-email">Email:</label>
+                            <input class="form-control" type="email" id="profile-email" name="email" value="abebe.kebede@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="profile-phone">Phone:</label>
+                            <input class="form-control" type="tel" id="profile-phone" name="phone" value="+251 912 345 678">
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold" for="profile-photo">Profile Photo:</label>
+                            <input class="form-control" type="file" id="profile-photo" name="photo">
+                        </div>
+                        <div class="d-flex flex-wrap gap-2">
+                            <button class="btn btn-brand" type="submit">Update Profile</button>
+                            <button class="btn btn-light border" type="button" data-bs-toggle="collapse" data-bs-target="#profileEditor">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
         </div>
     </main>
 
