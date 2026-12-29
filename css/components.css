@@ -1,0 +1,122 @@
+/* ==========================================================
+   Centered Form Boxes (Sign in, Register, Password)
+   ========================================================== */
+.auth-card {
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.auth-card-wide {
+    max-width: 680px;
+}
+
+.password-tabs .nav-link {
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+    font-weight: 600;
+}
+
+.password-tabs .nav-link.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--bg-white);
+}
+
+/* ==========================================================
+   Readable Text Column (FAQ, Terms, Agreement, Contact)
+   ========================================================== */
+.reading-column {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.content-box {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 28px;
+}
+
+/* ==========================================================
+   Area Menus, Summary Cards, Tables (Tenant, Owner, Admin)
+   ========================================================== */
+.area-menu {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 24px;
+}
+
+.area-menu .nav-link {
+    color: var(--gray-color);
+    font-weight: 500;
+    border-radius: 999px;
+    padding: 6px 14px;
+}
+
+.area-menu .nav-link:hover,
+.area-menu .nav-link.active {
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+}
+
+.summary-card {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 20px;
+    height: 100%;
+}
+
+.table-card {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    overflow: hidden;
+    padding: 0 !important;
+}
+
+/* Remove outer and vertical borders from tables inside .table-card */
+.table-card .table {
+    margin-bottom: 0;
+}
+
+.table-card .table caption {
+    padding: 0.75rem 1rem 0.5rem;
+}
+
+.table-card .table > :not(caption) > * > * {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-color: var(--border-color);
+    padding: 0.75rem 1rem;
+}
+
+.table-card .table > thead > tr > th,
+.table-card .table > tbody:first-child > tr:first-child > * {
+    border-top-width: 0;
+}
+
+.table-card .table > tbody > tr:last-child > * {
+    border-bottom-width: 0;
+}
+
+.owner-thumb {
+    width: 72px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tenant-avatar {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--border-color);
+}
+
