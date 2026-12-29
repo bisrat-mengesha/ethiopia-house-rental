@@ -39,6 +39,13 @@ a:hover {
     color: var(--gray-color);
 }
 
+/* Form labels use the same clear, bold style across the site. */
+.field-label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
 .back-link {
     display: inline-block;
     font-weight: 500;
@@ -192,4 +199,17 @@ a:hover {
 .site-footer a:hover {
     color: var(--primary-color);
     text-decoration: underline;
+}
+
+.footer-link-list {
+    display: grid;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-inline-links {
+    display: flex;
+    gap: 1rem;
 }

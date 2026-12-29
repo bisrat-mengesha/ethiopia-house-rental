@@ -79,19 +79,19 @@
                         <legend class="h5 fw-bold border-bottom pb-2 mb-3">Owner or Organization Information</legend>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-name">Full name or organization name:</label>
+                            <label class="field-label" for="owner-name">Full name or organization name:</label>
                             <input id="owner-name" class="form-control" type="text" name="owner_name" required
                                    placeholder="Your name or organization name">
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-rep">Authorized representative or manager:</label>
+                            <label class="field-label" for="owner-rep">Authorized representative or manager:</label>
                             <input id="owner-rep" class="form-control" type="text" name="rep_name"
                                    placeholder="Primary contact person's name">
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-id-type">Identification document type:</label>
+                            <label class="field-label" for="owner-id-type">Identification document type:</label>
                             <select id="owner-id-type" class="form-select" name="id_type" required>
                                 <option value="fayda">National ID (Fayda)</option>
                                 <option value="passport">Passport</option>
@@ -99,25 +99,25 @@
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-id">National ID or passport number:</label>
+                            <label class="field-label" for="owner-id">National ID or passport number:</label>
                             <input id="owner-id" class="form-control" type="text" name="owner_id" required
                                    placeholder="Enter your ID or passport number">
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-id-photo">Upload an ID or passport image or PDF:</label>
+                            <label class="field-label" for="owner-id-photo">Upload an ID or passport image or PDF:</label>
                             <input id="owner-id-photo" class="form-control" type="file" name="owner_id_photo"
                                    accept="image/*,.pdf" required>
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-license">Commercial license or registration number:</label>
+                            <label class="field-label" for="owner-license">Commercial license or registration number:</label>
                             <input id="owner-license" class="form-control" type="text" name="trade_license"
                                    placeholder="For organizations">
                         </div>
 
                         <div class="mb-0">
-                            <label class="form-label fw-semibold" for="owner-tin">Taxpayer Identification Number (TIN):</label>
+                            <label class="field-label" for="owner-tin">Taxpayer Identification Number (TIN):</label>
                             <input id="owner-tin" class="form-control" type="text" name="tin_number"
                                    placeholder="Optional for individuals">
                         </div>
@@ -127,7 +127,7 @@
                         <legend class="h5 fw-bold border-bottom pb-2 mb-3">Contact Information</legend>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-phone">Phone number:</label>
+                            <label class="field-label" for="owner-phone">Phone number:</label>
                             <input id="owner-phone" class="form-control" type="tel" name="phone" required
                                    pattern="^(\+251|0)[79][0-9]{8}$"
                                    placeholder="+251911223344 or 0911223344"
@@ -135,20 +135,20 @@
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-alt-phone">Alternative phone number:</label>
+                            <label class="field-label" for="owner-alt-phone">Alternative phone number:</label>
                             <input id="owner-alt-phone" class="form-control" type="tel" name="alt_phone"
                                    pattern="^(\+251|0)[79][0-9]{8}$"
                                    placeholder="+251911223344">
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-email">Email address:</label>
+                            <label class="field-label" for="owner-email">Email address:</label>
                             <input id="owner-email" class="form-control" type="email" name="email" required
                                    placeholder="contact@example.com">
                         </div>
 
                         <div class="mb-0">
-                            <label class="form-label fw-semibold" for="owner-city">City or regional state:</label>
+                            <label class="field-label" for="owner-city">City or regional state:</label>
                             <select id="owner-city" class="form-select" name="city">
                                 <option>Addis Ababa</option>
                                 <option>Dire Dawa</option>
@@ -172,12 +172,12 @@
                         <legend class="h5 fw-bold border-bottom pb-2 mb-3">Account Security</legend>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold" for="owner-password">Password (at least 6 characters):</label>
+                            <label class="field-label" for="owner-password">Password (at least 6 characters):</label>
                             <input id="owner-password" class="form-control" type="password" name="password" minlength="6" required>
                         </div>
 
                         <div class="mb-0">
-                            <label class="form-label fw-semibold" for="owner-password-confirm">Confirm password:</label>
+                            <label class="field-label" for="owner-password-confirm">Confirm password:</label>
                             <input id="owner-password-confirm" class="form-control" type="password" name="password_confirm"
                                    minlength="6" required>
                         </div>
@@ -215,7 +215,7 @@
             <div class="row g-4 pb-4 border-bottom">
                 <div class="col-12 col-md-4">
                     <h3 class="site-footer-heading">Support</h3>
-                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                    <ul class="footer-link-list">
                         <li><a href="help-contact.html">Help &amp; Contact</a></li>
                         <li><a href="terms-of-use.html">Terms of Use</a></li>
                     </ul>
@@ -223,14 +223,14 @@
 
                 <div class="col-12 col-md-4">
                     <h3 class="site-footer-heading">For Owners</h3>
-                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                    <ul class="footer-link-list">
                         <li><a href="owner-registration.html">Owner Registration</a></li>
                     </ul>
                 </div>
 
                 <div class="col-12 col-md-4">
                     <h3 class="site-footer-heading">For Tenants</h3>
-                    <ul class="list-unstyled mb-0 d-grid gap-1">
+                    <ul class="footer-link-list">
                         <li><a href="index.html">Browse Houses</a></li>
                         <li><a href="tenant-registration.html">Tenant Registration</a></li>
                     </ul>
