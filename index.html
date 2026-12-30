@@ -58,11 +58,11 @@
         <div class="container">
             <section class="mb-5">
                 <h1 class="visually-hidden">Find a House to Rent</h1>
-                <form class="search-pill-wrap">
-                    <div class="search-pill">
+                <form class="search-bar-wrap">
+                    <div class="search-bar">
                         <div class="row g-2 align-items-center">
-                            <div class="col-12 col-lg-4 search-pill-field">
-                                <label class="search-pill-label" for="search-area">Area</label>
+                            <div class="col-12 col-lg-4 search-bar-field">
+                                <label class="search-bar-label" for="search-area">Area</label>
                                 <input id="search-area" class="form-control" type="text" name="area" list="ethiopia-locations"
                                        placeholder="Bole, Hawassa, Bahir Dar, Adama">
                                 <datalist id="ethiopia-locations">
@@ -87,13 +87,13 @@
                                 </datalist>
                             </div>
 
-                            <div class="col-12 col-lg-3 search-pill-field">
-                                <label class="search-pill-label" for="search-maxprice">Max price (ETB)</label>
+                            <div class="col-12 col-lg-3 search-bar-field">
+                                <label class="search-bar-label" for="search-maxprice">Max price (ETB)</label>
                                 <input id="search-maxprice" class="form-control" type="number" name="maxprice" min="4000" step="any" placeholder="Any">
                             </div>
 
-                            <div class="col-12 col-lg-2 search-pill-field search-pill-field-last">
-                                <label class="search-pill-label" for="search-bedrooms">Bedrooms</label>
+                            <div class="col-12 col-lg-2 search-bar-field search-bar-field-last">
+                                <label class="search-bar-label" for="search-bedrooms">Bedrooms</label>
                                 <select id="search-bedrooms" class="form-select" name="bedrooms">
                                     <option value="">Any</option>
                                     <option>1</option>
@@ -104,10 +104,10 @@
                             </div>
 
                             <div class="col-12 col-lg-3 d-flex align-items-center justify-content-lg-end gap-2 mt-2 mt-lg-0">
-                                <button type="button" class="btn filter-pill-btn" data-bs-toggle="modal" data-bs-target="#filtersModal">
+                                <button type="button" class="btn filter-button" data-bs-toggle="modal" data-bs-target="#filtersModal">
                                     Filters
                                 </button>
-                                <button type="submit" class="btn btn-brand search-circle-btn" aria-label="Search Houses">
+                                <button type="submit" class="btn btn-brand search-button" aria-label="Search Houses">
                                     Go
                                 </button>
                             </div>
