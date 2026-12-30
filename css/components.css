@@ -1,7 +1,7 @@
 /* ==========================================================
    Centered Form Boxes (Sign in, Register, Password)
    ========================================================== */
-.auth-card {
+.form-panel {
     max-width: 480px;
     margin: 0 auto;
     background-color: var(--bg-white);
@@ -11,7 +11,7 @@
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
 }
 
-.auth-card-wide {
+.wide-form-panel {
     max-width: 680px;
 }
 

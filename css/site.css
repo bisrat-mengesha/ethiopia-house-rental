@@ -35,7 +35,7 @@ a:hover {
     color: var(--primary-hover);
 }
 
-.text-muted-custom {
+.muted-text {
     color: var(--gray-color);
 }
 
@@ -57,28 +57,28 @@ a:hover {
 }
 
 /* Custom primary and outline buttons */
-.btn-brand {
+.primary-button {
     background-color: var(--primary-color);
     border-color: var(--primary-color);
     color: var(--bg-white);
     font-weight: 600;
 }
 
-.btn-brand:hover,
-.btn-brand:focus {
+.primary-button:hover,
+.primary-button:focus {
     background-color: var(--primary-hover);
     border-color: var(--primary-hover);
     color: var(--bg-white);
 }
 
-.btn-outline-brand {
+.outline-button {
     border-color: var(--primary-color);
     color: var(--primary-color);
     font-weight: 600;
 }
 
-.btn-outline-brand:hover,
-.btn-outline-brand:focus {
+.outline-button:hover,
+.outline-button:focus {
     background-color: var(--primary-color);
     border-color: var(--primary-color);
     color: var(--bg-white);
