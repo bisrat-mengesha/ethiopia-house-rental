@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tenant Dashboard - Ethiopia House Rental</title>
-    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
 </head>
 <body>
 <?php require __DIR__ . '/header.php'; ?>
@@ -18,12 +18,12 @@
             <div class="row g-4 align-items-start">
                 <div class="col-12 col-md-4">
                     <div class="summary-card text-center">
-                        <img src="img/Abebe.jpg" alt="Abebe Kebede" class="tenant-avatar mb-3">
+                        <img src="../assets/images/Abebe.jpg" alt="Abebe Kebede" class="tenant-avatar mb-3">
                         <h2 class="h5 fw-bold mb-1">Abebe Kebede</h2>
                         <p class="muted-text mb-3">Tenant Account</p>
                         <div class="d-grid gap-2">
                             <button class="btn primary-button btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#profileEditor" aria-expanded="false" aria-controls="profileEditor">Edit Profile</button>
-                            <a class="btn outline-button btn-sm" href="../password-help.php#change-password">Change Password</a>
+                            <a class="btn outline-button btn-sm" href="../auth/password-help.php#change-password">Change Password</a>
                         </div>
                     </div>
                 </div>
@@ -85,6 +85,6 @@
 
 <?php require __DIR__ . '/footer.php'; ?>
 
-    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Browse Houses - Ethiopia House Rental</title>
-    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/property-listings.css">
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <link rel="stylesheet" href="assets/css/property-listings.css">
 </head>
 <body>
-<?php $page = 'index'; require __DIR__ . '/header.php'; ?>
+<?php $page = 'index'; require __DIR__ . '/includes/header.php'; ?>
 
     <main class="py-4">
         <div class="container">
@@ -116,7 +116,7 @@
                 <div class="row row-cols-2 row-cols-md-3 g-4">
                     <div class="col" data-bedrooms="2">
                         <a class="square-house-card details-link" href="house-details/house-detail.php">
-                            <img src="owner/HouseOwnerAssets/MyHouse1.png" alt="Apartment in Bole, Addis Ababa" class="square-house-img">
+                            <img src="assets/images/MyHouse1.png" alt="Apartment in Bole, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Bole, Addis Ababa</p>
                             <p class="square-house-type">Apartment</p>
                             <p class="square-house-price">12,000 ETB/month</p>
@@ -125,7 +125,7 @@
 
                     <div class="col" data-bedrooms="1">
                         <a class="square-house-card details-link" href="house-details/house-detail-2.php">
-                            <img src="owner/HouseOwnerAssets/MyHouse2.png" alt="Single room in Mekanisa, Addis Ababa" class="square-house-img">
+                            <img src="assets/images/MyHouse2.png" alt="Single room in Mekanisa, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Mekanisa, Addis Ababa</p>
                             <p class="square-house-type">Single Room</p>
                             <p class="square-house-price">8,000 ETB/month</p>
@@ -134,7 +134,7 @@
 
                     <div class="col" data-bedrooms="3">
                         <a class="square-house-card details-link" href="house-details/house-detail-3.php">
-                            <img src="owner/HouseOwnerAssets/MyHouse3.png" alt="Apartment in Piassa, Addis Ababa" class="square-house-img">
+                            <img src="assets/images/MyHouse3.png" alt="Apartment in Piassa, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Piassa, Addis Ababa</p>
                             <p class="square-house-type">Apartment</p>
                             <p class="square-house-price">60,000 ETB/month</p>
@@ -143,7 +143,7 @@
 
                     <div class="col" data-bedrooms="3">
                         <a class="square-house-card details-link" href="house-details/house-detail-4.php">
-                            <img src="owner/HouseOwnerAssets/MyHouse4.png" alt="Family house in Sarbet, Addis Ababa" class="square-house-img">
+                            <img src="assets/images/MyHouse4.png" alt="Family house in Sarbet, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Sarbet, Addis Ababa</p>
                             <p class="square-house-type">House</p>
                             <p class="square-house-price">35,000 ETB/month</p>
@@ -152,7 +152,7 @@
 
                     <div class="col" data-bedrooms="3">
                         <a class="square-house-card details-link" href="house-details/house-detail-5.php">
-                            <img src="owner/HouseOwnerAssets/MyHouse5.png" alt="Compound house in CMC, Addis Ababa" class="square-house-img">
+                            <img src="assets/images/MyHouse5.png" alt="Compound house in CMC, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">CMC, Addis Ababa</p>
                             <p class="square-house-type">Compound house</p>
                             <p class="square-house-price">45,000 ETB/month</p>
@@ -161,7 +161,7 @@
 
                     <div class="col" data-bedrooms="4">
                         <a class="square-house-card details-link" href="house-details/house-detail-6.php">
-                            <img src="owner/HouseOwnerAssets/MyHouse6.png" alt="Modern villa in Kazanchis, Addis Ababa" class="square-house-img">
+                            <img src="assets/images/MyHouse6.png" alt="Modern villa in Kazanchis, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Kazanchis, Addis Ababa</p>
                             <p class="square-house-type">Villa</p>
                             <p class="square-house-price">75,000 ETB/month</p>
@@ -172,9 +172,9 @@
         </div>
     </main>
 
-<?php require __DIR__ . '/footer.php'; ?>
+<?php require __DIR__ . '/includes/footer.php'; ?>
 
-    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/house-search.js"></script>
+    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/house-search.js"></script>
 </body>
 </html>

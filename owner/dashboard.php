@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Owner Dashboard - Ethiopia House Rental</title>
-    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
 </head>
 <body>
 <?php require __DIR__ . '/header.php'; ?>
@@ -19,7 +19,7 @@
             <div class="row g-4 mb-5 align-items-stretch">
                 <div class="col-12 col-md-4">
                     <div class="summary-card text-center">
-                        <img src="HouseOwnerAssets/HouseOwnerImage.png" alt="Dereje Kebede" class="img-fluid rounded-4 mb-3">
+                        <img src="../assets/images/HouseOwnerImage.png" alt="Dereje Kebede" class="img-fluid rounded-4 mb-3">
                         <h2 class="h6 fw-bold mb-0">Dereje Kebede</h2>
                     </div>
                 </div>
@@ -85,7 +85,7 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td><img src="HouseOwnerAssets/MyHouse1.png" alt="Bole, Addis Ababa" class="owner-thumb"></td>
+                                <td><img src="../assets/images/MyHouse1.png" alt="Bole, Addis Ababa" class="owner-thumb"></td>
                                 <td>Bole, Addis Ababa</td>
                                 <td>Apartment</td>
                                 <td>12,000</td>
@@ -96,7 +96,7 @@
                                 </td>
                             </tr>
                             <tr>
-                                <td><img src="HouseOwnerAssets/MyHouse2.png" alt="Mekanisa, Addis Ababa" class="owner-thumb"></td>
+                                <td><img src="../assets/images/MyHouse2.png" alt="Mekanisa, Addis Ababa" class="owner-thumb"></td>
                                 <td>Mekanisa, Addis Ababa</td>
                                 <td>Single Room</td>
                                 <td>8,000</td>
@@ -107,7 +107,7 @@
                                 </td>
                             </tr>
                             <tr>
-                                <td><img src="HouseOwnerAssets/MyHouse3.png" alt="Piassa, Addis Ababa" class="owner-thumb"></td>
+                                <td><img src="../assets/images/MyHouse3.png" alt="Piassa, Addis Ababa" class="owner-thumb"></td>
                                 <td>Piassa, Addis Ababa</td>
                                 <td>Apartment</td>
                                 <td>60,000</td>
@@ -118,7 +118,7 @@
                                 </td>
                             </tr>
                             <tr>
-                                <td><img src="HouseOwnerAssets/MyHouse4.png" alt="Sarbet, Addis Ababa" class="owner-thumb"></td>
+                                <td><img src="../assets/images/MyHouse4.png" alt="Sarbet, Addis Ababa" class="owner-thumb"></td>
                                 <td>Sarbet, Addis Ababa</td>
                                 <td>House</td>
                                 <td>35,000</td>
@@ -129,7 +129,7 @@
                                 </td>
                             </tr>
                             <tr>
-                                <td><img src="HouseOwnerAssets/MyHouse5.png" alt="CMC, Addis Ababa" class="owner-thumb"></td>
+                                <td><img src="../assets/images/MyHouse5.png" alt="CMC, Addis Ababa" class="owner-thumb"></td>
                                 <td>CMC, Addis Ababa</td>
                                 <td>Compound house</td>
                                 <td>45,000</td>
@@ -140,7 +140,7 @@
                                 </td>
                             </tr>
                             <tr>
-                                <td><img src="HouseOwnerAssets/MyHouse6.png" alt="Kazanchis, Addis Ababa" class="owner-thumb"></td>
+                                <td><img src="../assets/images/MyHouse6.png" alt="Kazanchis, Addis Ababa" class="owner-thumb"></td>
                                 <td>Kazanchis, Addis Ababa</td>
                                 <td>Villa</td>
                                 <td>75,000</td>
@@ -159,7 +159,7 @@
 
 <?php require __DIR__ . '/footer.php'; ?>
 
-    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../js/owner-actions.js"></script>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/owner-actions.js"></script>
 </body>
 </html>

@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign In - Ethiopia House Rental</title>
-    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
 </head>
 <body>
-<?php $page = 'signin'; require __DIR__ . '/header.php'; ?>
+<?php $page = 'signin'; require __DIR__ . '/../includes/header.php'; ?>
 
     <main class="py-5">
         <div class="container">
             <div class="form-panel">
-                <p class="mb-3"><a href="index.php">&larr; Back to home</a></p>
+                <p class="mb-3"><a href="../index.php">&larr; Back to home</a></p>
                 <h1 class="h3 fw-bold mb-2">Sign In</h1>
                 <p class="muted-text mb-4">Enter your phone number or email address and password.</p>
 
@@ -44,17 +44,17 @@
                 <div class="border-top pt-3">
                     <p class="muted-text small fw-semibold mb-2">Demo only:</p>
                     <div class="d-flex flex-wrap gap-2">
-                        <a class="btn outline-button btn-sm" href="tenant/dashboard.php">Tenant Dashboard</a>
-                        <a class="btn outline-button btn-sm" href="owner/dashboard.php">Owner Dashboard</a>
-                        <a class="btn outline-button btn-sm" href="admin/admin-dashboard.php">Admin Dashboard</a>
+                        <a class="btn outline-button btn-sm" href="../tenant/dashboard.php">Tenant Dashboard</a>
+                        <a class="btn outline-button btn-sm" href="../owner/dashboard.php">Owner Dashboard</a>
+                        <a class="btn outline-button btn-sm" href="../admin/admin-dashboard.php">Admin Dashboard</a>
                     </div>
                 </div>
             </div>
         </div>
     </main>
 
-<?php require __DIR__ . '/footer.php'; ?>
+<?php require __DIR__ . '/../includes/footer.php'; ?>
 
-    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

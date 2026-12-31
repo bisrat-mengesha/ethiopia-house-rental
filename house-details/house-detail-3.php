@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Apartment in Piassa - Ethiopia House Rental</title>
-    <link rel="stylesheet" href="../bootstrap-5.3.9-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/components.css">
-    <link rel="stylesheet" href="../css/property-listings.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/property-listings.css">
 </head>
 <body>
 <?php require __DIR__ . '/header.php'; ?>
@@ -17,7 +17,7 @@
             <a class="d-inline-block mb-3" href="../index.php">&larr; Back to houses</a>
 
             <div class="mb-4">
-                <img src="../owner/HouseOwnerAssets/MyHouse3.png" alt="Apartment in Piassa, Addis Ababa" class="detail-photo">
+                <img src="../assets/images/MyHouse3.png" alt="Apartment in Piassa, Addis Ababa" class="detail-photo">
             </div>
 
             <div class="row g-4 align-items-start">
@@ -82,6 +82,6 @@
 
 <?php require __DIR__ . '/footer.php'; ?>
 
-    <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

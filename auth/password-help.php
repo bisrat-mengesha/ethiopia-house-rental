@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Password Help - Ethiopia House Rental</title>
-    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
 </head>
 <body>
-<?php $page = 'password-help'; require __DIR__ . '/header.php'; ?>
+<?php $page = 'password-help'; require __DIR__ . '/../includes/header.php'; ?>
 
     <main class="py-5">
         <div class="container">
@@ -41,7 +41,7 @@
                     <section id="change-password" class="tab-pane fade" role="tabpanel" aria-labelledby="change-password-tab" tabindex="0">
                         <h2 class="h5 fw-bold mb-2">Change your password</h2>
                         <p class="muted-text mb-4">For a signed-in tenant account, enter your current password and choose a new one.</p>
-                        <form action="tenant/dashboard.php" method="post">
+                        <form action="../tenant/dashboard.php" method="post">
                             <div class="mb-3">
                                 <label class="field-label" for="current-password">Current Password:</label>
                                 <input class="form-control" type="password" id="current-password" name="current-password" required>
@@ -56,7 +56,7 @@
                             </div>
                             <div class="d-flex flex-wrap gap-2">
                                 <button class="btn primary-button" type="submit">Change Password</button>
-                                <a class="btn btn-light border" href="tenant/dashboard.php">Back to tenant dashboard</a>
+                                <a class="btn btn-light border" href="../tenant/dashboard.php">Back to tenant dashboard</a>
                             </div>
                         </form>
                     </section>
@@ -65,8 +65,8 @@
         </div>
     </main>
 
-<?php require __DIR__ . '/footer.php'; ?>
-    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/password-help.js"></script>
+<?php require __DIR__ . '/../includes/footer.php'; ?>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/password-help.js"></script>
 </body>
 </html>

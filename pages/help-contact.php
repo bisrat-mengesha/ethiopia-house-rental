@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Help &amp; Contact - Ethiopia House Rental</title>
-    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
 </head>
 <body>
-<?php $page = 'help-contact'; require __DIR__ . '/header.php'; ?>
+<?php $page = 'help-contact'; require __DIR__ . '/../includes/header.php'; ?>
 
     <main class="py-5">
         <div class="container">
             <div class="reading-column">
-                <p class="mb-3"><a href="index.php">&larr; Back to home</a></p>
+                <p class="mb-3"><a href="../index.php">&larr; Back to home</a></p>
                 <h1 class="h3 fw-bold mb-2">Help &amp; Contact</h1>
                 <p class="muted-text mb-4">Find answers to common questions or contact our team for help.</p>
 
@@ -24,7 +24,7 @@
                         <h3 class="h5 fw-bold mb-3">For tenants</h3>
                         <details class="mb-3" open>
                             <summary class="fw-semibold">How can I find a house?</summary>
-                            <p class="mt-2 mb-0 muted-text">Use the search on the <a href="index.php">home page</a> to filter homes by area, maximum price, type, and number of bedrooms.</p>
+                            <p class="mt-2 mb-0 muted-text">Use the search on the <a href="../index.php">home page</a> to filter homes by area, maximum price, type, and number of bedrooms.</p>
                         </details>
                         <details class="mb-3">
                             <summary class="fw-semibold">What identification do I need to register?</summary>
@@ -48,7 +48,7 @@
                         <h3 class="h5 fw-bold mb-3">For property owners and real estate organizations</h3>
                         <details class="mb-3" open>
                             <summary class="fw-semibold">How do I list a property?</summary>
-                            <p class="mt-2 mb-0 muted-text">Sign in and open <a href="owner/manage-listings.php">Manage Listings</a> to complete the Add New Listing form.</p>
+                            <p class="mt-2 mb-0 muted-text">Sign in and open <a href="../owner/manage-listings.php">Manage Listings</a> to complete the Add New Listing form.</p>
                         </details>
                         <details class="mb-3">
                             <summary class="fw-semibold">What information is requested when registering as an owner?</summary>
@@ -103,7 +103,7 @@
         </div>
     </main>
 
-<?php require __DIR__ . '/footer.php'; ?>
-    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+<?php require __DIR__ . '/../includes/footer.php'; ?>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tenant Registration - Ethiopia House Rental</title>
-    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
 </head>
 <body>
-<?php $page = 'tenant-registration'; require __DIR__ . '/header.php'; ?>
+<?php $page = 'tenant-registration'; require __DIR__ . '/../includes/header.php'; ?>
 
     <main class="py-5">
         <div class="container">
@@ -112,7 +112,7 @@
                     <div class="form-check mb-4">
                         <input id="tenant-terms" class="form-check-input" type="checkbox" name="terms" required>
                         <label class="form-check-label" for="tenant-terms">
-                            I agree to the <a href="terms-of-use.html">terms of use</a>
+                            I agree to the <a href="../pages/terms-of-use.html">terms of use</a>
                             and confirm that my identification information is true
                             and correct.
                         </label>
@@ -136,8 +136,8 @@
         </div>
     </main>
 
-<?php require __DIR__ . '/footer.php'; ?>
+<?php require __DIR__ . '/../includes/footer.php'; ?>
 
-    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
