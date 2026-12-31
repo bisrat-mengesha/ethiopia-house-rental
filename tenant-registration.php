@@ -14,7 +14,7 @@
     <main class="py-5">
         <div class="container">
             <div class="form-panel wide-form-panel">
-                <p class="mb-3"><a href="register.php">&larr; Back to account selection</a></p>
+                <p class="mb-3"><a href="register.html">&larr; Back to account selection</a></p>
 
                 <h1 class="h3 fw-bold mb-2">Register as a Tenant</h1>
                 <p class="muted-text mb-4">
@@ -112,7 +112,7 @@
                     <div class="form-check mb-4">
                         <input id="tenant-terms" class="form-check-input" type="checkbox" name="terms" required>
                         <label class="form-check-label" for="tenant-terms">
-                            I agree to the <a href="terms-of-use.php">terms of use</a>
+                            I agree to the <a href="terms-of-use.html">terms of use</a>
                             and confirm that my identification information is true
                             and correct.
                         </label>

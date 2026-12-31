@@ -115,7 +115,7 @@
                 </div>
                 <div class="row row-cols-2 row-cols-md-3 g-4">
                     <div class="col" data-bedrooms="2">
-                        <a class="square-house-card details-link" href="house-details/house-detail.html">
+                        <a class="square-house-card details-link" href="house-details/house-detail.php">
                             <img src="owner/HouseOwnerAssets/MyHouse1.png" alt="Apartment in Bole, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Bole, Addis Ababa</p>
                             <p class="square-house-type">Apartment</p>
@@ -124,7 +124,7 @@
                     </div>
 
                     <div class="col" data-bedrooms="1">
-                        <a class="square-house-card details-link" href="house-details/house-detail-2.html">
+                        <a class="square-house-card details-link" href="house-details/house-detail-2.php">
                             <img src="owner/HouseOwnerAssets/MyHouse2.png" alt="Single room in Mekanisa, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Mekanisa, Addis Ababa</p>
                             <p class="square-house-type">Single Room</p>
@@ -133,7 +133,7 @@
                     </div>
 
                     <div class="col" data-bedrooms="3">
-                        <a class="square-house-card details-link" href="house-details/house-detail-3.html">
+                        <a class="square-house-card details-link" href="house-details/house-detail-3.php">
                             <img src="owner/HouseOwnerAssets/MyHouse3.png" alt="Apartment in Piassa, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Piassa, Addis Ababa</p>
                             <p class="square-house-type">Apartment</p>
@@ -142,7 +142,7 @@
                     </div>
 
                     <div class="col" data-bedrooms="3">
-                        <a class="square-house-card details-link" href="house-details/house-detail-4.html">
+                        <a class="square-house-card details-link" href="house-details/house-detail-4.php">
                             <img src="owner/HouseOwnerAssets/MyHouse4.png" alt="Family house in Sarbet, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Sarbet, Addis Ababa</p>
                             <p class="square-house-type">House</p>
@@ -151,7 +151,7 @@
                     </div>
 
                     <div class="col" data-bedrooms="3">
-                        <a class="square-house-card details-link" href="house-details/house-detail-5.html">
+                        <a class="square-house-card details-link" href="house-details/house-detail-5.php">
                             <img src="owner/HouseOwnerAssets/MyHouse5.png" alt="Compound house in CMC, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">CMC, Addis Ababa</p>
                             <p class="square-house-type">Compound house</p>
@@ -160,7 +160,7 @@
                     </div>
 
                     <div class="col" data-bedrooms="4">
-                        <a class="square-house-card details-link" href="house-details/house-detail-6.html">
+                        <a class="square-house-card details-link" href="house-details/house-detail-6.php">
                             <img src="owner/HouseOwnerAssets/MyHouse6.png" alt="Modern villa in Kazanchis, Addis Ababa" class="square-house-img">
                             <p class="square-house-title">Kazanchis, Addis Ababa</p>
                             <p class="square-house-type">Villa</p>

@@ -37,16 +37,16 @@
 
                 <p class="mb-2">
                     Don't have an account?
-                    <a href="register.php">Create an account</a>.
+                    <a href="register.html">Create an account</a>.
                 </p>
                 <p class="mb-4"><a href="password-help.php#reset-password">Forgot your password?</a></p>
 
                 <div class="border-top pt-3">
                     <p class="muted-text small fw-semibold mb-2">Demo only:</p>
                     <div class="d-flex flex-wrap gap-2">
-                        <a class="btn outline-button btn-sm" href="tenant/dashboard.html">Tenant Dashboard</a>
-                        <a class="btn outline-button btn-sm" href="owner/dashboard.html">Owner Dashboard</a>
-                        <a class="btn outline-button btn-sm" href="admin/admin-dashboard.html">Admin Dashboard</a>
+                        <a class="btn outline-button btn-sm" href="tenant/dashboard.php">Tenant Dashboard</a>
+                        <a class="btn outline-button btn-sm" href="owner/dashboard.php">Owner Dashboard</a>
+                        <a class="btn outline-button btn-sm" href="admin/admin-dashboard.php">Admin Dashboard</a>
                     </div>
                 </div>
             </div>

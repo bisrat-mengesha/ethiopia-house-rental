@@ -41,7 +41,7 @@
                     <section id="change-password" class="tab-pane fade" role="tabpanel" aria-labelledby="change-password-tab" tabindex="0">
                         <h2 class="h5 fw-bold mb-2">Change your password</h2>
                         <p class="muted-text mb-4">For a signed-in tenant account, enter your current password and choose a new one.</p>
-                        <form action="tenant/dashboard.html" method="post">
+                        <form action="tenant/dashboard.php" method="post">
                             <div class="mb-3">
                                 <label class="field-label" for="current-password">Current Password:</label>
                                 <input class="form-control" type="password" id="current-password" name="current-password" required>
@@ -56,7 +56,7 @@
                             </div>
                             <div class="d-flex flex-wrap gap-2">
                                 <button class="btn primary-button" type="submit">Change Password</button>
-                                <a class="btn btn-light border" href="tenant/dashboard.html">Back to tenant dashboard</a>
+                                <a class="btn btn-light border" href="tenant/dashboard.php">Back to tenant dashboard</a>
                             </div>
                         </form>
                     </section>

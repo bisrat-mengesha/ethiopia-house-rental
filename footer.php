@@ -5,7 +5,7 @@
                     <h3 class="site-footer-heading">Support</h3>
                     <ul class="footer-link-list">
                         <li><a href="help-contact.php">Help &amp; Contact</a></li>
-                        <li><a href="terms-of-use.php">Terms of Use</a></li>
+                        <li><a href="terms-of-use.html">Terms of Use</a></li>
                     </ul>
                 </div>
 

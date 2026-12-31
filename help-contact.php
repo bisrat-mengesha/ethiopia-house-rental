@@ -48,7 +48,7 @@
                         <h3 class="h5 fw-bold mb-3">For property owners and real estate organizations</h3>
                         <details class="mb-3" open>
                             <summary class="fw-semibold">How do I list a property?</summary>
-                            <p class="mt-2 mb-0 muted-text">Sign in and open <a href="owner/manage-listings.html">Manage Listings</a> to complete the Add New Listing form.</p>
+                            <p class="mt-2 mb-0 muted-text">Sign in and open <a href="owner/manage-listings.php">Manage Listings</a> to complete the Add New Listing form.</p>
                         </details>
                         <details class="mb-3">
                             <summary class="fw-semibold">What information is requested when registering as an owner?</summary>

@@ -33,7 +33,7 @@
                     <div class="d-flex align-items-center gap-2 ms-auto mt-2 mt-lg-0">
                         <a class="nav-link" href="index.php">Home</a>
 <?php endif; ?>
-                        <a class="nav-register-button" href="register.php">Register</a>
+                        <a class="nav-register-button" href="register.html">Register</a>
                         <div class="dropdown">
                             <button class="nav-menu-toggle dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
                                 Menu

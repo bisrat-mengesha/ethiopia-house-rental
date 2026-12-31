@@ -9,27 +9,7 @@
     <link rel="stylesheet" href="../css/components.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg site-navbar py-3">
-            <div class="container">
-                <a class="site-brand" href="../index.php">Ethiopia House Rental</a>
-
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNavbar" aria-controls="adminNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse" id="adminNavbar">
-                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
-                        <li class="nav-item"><a class="nav-link active" href="admin-dashboard.html">Dashboard</a></li>
-                        <li class="nav-item"><a class="nav-link" href="manage-users.html">Manage Users</a></li>
-                        <li class="nav-item"><a class="nav-link" href="verify-listings.html">Verify Listings</a></li>
-                        <li class="nav-item"><a class="nav-link" href="view-reports.html">Reports</a></li>
-                        <li class="nav-item"><a class="nav-link" href="../signin.php">Sign Out</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
+<?php require __DIR__ . '/header.php'; ?>
 
     <main class="py-4 py-md-5">
         <div class="container">
@@ -84,19 +64,19 @@
                 <h2 class="h5 fw-bold mb-3">Quick Links</h2>
                 <div class="row g-3">
                     <div class="col-12 col-md-4">
-                        <a class="summary-card d-block h-100 text-decoration-none" href="manage-users.html">
+                        <a class="summary-card d-block h-100 text-decoration-none" href="manage-users.php">
                             <h3 class="h6 fw-bold">User Management</h3>
                             <p class="muted-text mb-0">View and manage tenant and owner accounts.</p>
                         </a>
                     </div>
                     <div class="col-12 col-md-4">
-                        <a class="summary-card d-block h-100 text-decoration-none" href="verify-listings.html">
+                        <a class="summary-card d-block h-100 text-decoration-none" href="verify-listings.php">
                             <h3 class="h6 fw-bold">Listing Verification</h3>
                             <p class="muted-text mb-0">Review submitted houses and verify listing details.</p>
                         </a>
                     </div>
                     <div class="col-12 col-md-4">
-                        <a class="summary-card d-block h-100 text-decoration-none" href="view-reports.html">
+                        <a class="summary-card d-block h-100 text-decoration-none" href="view-reports.php">
                             <h3 class="h6 fw-bold">System Reports</h3>
                             <p class="muted-text mb-0">Review users, listings, rental requests, and payments.</p>
                         </a>
@@ -122,9 +102,9 @@
                     <div class="summary-card">
                         <h2 class="h5 fw-bold mb-3">Admin Tasks</h2>
                         <ul class="mb-0 d-grid gap-2">
-                            <li><a href="manage-users.html">Manage Tenant and House Owner Accounts</a></li>
-                            <li><a href="verify-listings.html">Review and Verify House Listings</a></li>
-                            <li><a href="view-reports.html">View System Reports</a></li>
+                            <li><a href="manage-users.php">Manage Tenant and House Owner Accounts</a></li>
+                            <li><a href="verify-listings.php">Review and Verify House Listings</a></li>
+                            <li><a href="view-reports.php">View System Reports</a></li>
                         </ul>
                     </div>
                 </div>
@@ -145,12 +125,7 @@
         </div>
     </main>
 
-    <footer class="site-footer">
-        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
-            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
-            <p class="mb-0">House Rental Management System - Admin Section</p>
-        </div>
-    </footer>
+<?php require __DIR__ . '/footer.php'; ?>
 
     <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>

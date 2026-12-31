@@ -9,36 +9,7 @@
     <link rel="stylesheet" href="../css/components.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg site-navbar py-3">
-            <div class="container">
-                <a class="site-brand" href="../index.php">Ethiopia House Rental</a>
-
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ownerNavbar" aria-controls="ownerNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse" id="ownerNavbar">
-                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
-                        <li class="nav-item"><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
-                        <li class="nav-item"><a class="nav-link" href="manage-listings.html">Manage Listings</a></li>
-                        <li class="nav-item"><a class="nav-link" href="rental-requests.html">Rental Requests</a></li>
-                        <li class="nav-item"><a class="nav-link" href="my-tenants.html">My Tenants</a></li>
-                        <li class="nav-item dropdown">
-                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">More</button>
-                            <ul class="dropdown-menu dropdown-menu-end">
-                                <li><a class="dropdown-item" href="report-user.html">Report User</a></li>
-                                <li><a class="dropdown-item" href="../help-contact.php#faq">FAQ</a></li>
-                                <li><a class="dropdown-item" href="../terms-of-use.php">Terms of Use</a></li>
-                                <li><a class="dropdown-item" href="../help-contact.php#contact">Help &amp; Contact</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item"><a class="nav-link" href="../signin.php">Sign Out</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
+<?php require __DIR__ . '/header.php'; ?>
 
     <main class="py-4 py-md-5">
         <div class="container">
@@ -61,7 +32,7 @@
                                     <h3 class="h6 fw-bold">Manage Listings</h3>
                                     <p class="muted-text small mb-3">add, edit or delete your houses</p>
                                 </div>
-                                <a class="btn primary-button btn-sm" href="manage-listings.html">Manage Listings</a>
+                                <a class="btn primary-button btn-sm" href="manage-listings.php">Manage Listings</a>
                             </div>
                         </div>
 
@@ -71,7 +42,7 @@
                                     <h3 class="h6 fw-bold">Accept or Reject Requests</h3>
                                     <p class="muted-text small mb-3">respond to tenant requests</p>
                                 </div>
-                                <a class="btn primary-button btn-sm" href="rental-requests.html">Accept or Reject Requests</a>
+                                <a class="btn primary-button btn-sm" href="rental-requests.php">Accept or Reject Requests</a>
                             </div>
                         </div>
 
@@ -81,7 +52,7 @@
                                     <h3 class="h6 fw-bold">View My Tenants</h3>
                                     <p class="muted-text small mb-3">see who is renting from you</p>
                                 </div>
-                                <a class="btn outline-button btn-sm" href="my-tenants.html">View My Tenants</a>
+                                <a class="btn outline-button btn-sm" href="my-tenants.php">View My Tenants</a>
                             </div>
                         </div>
 
@@ -91,7 +62,7 @@
                                     <h3 class="h6 fw-bold">Report User</h3>
                                     <p class="muted-text small mb-3">report a problem tenant</p>
                                 </div>
-                                <a class="btn outline-button btn-sm" href="report-user.html">Report User</a>
+                                <a class="btn outline-button btn-sm" href="report-user.php">Report User</a>
                             </div>
                         </div>
                     </div>
@@ -186,15 +157,7 @@
         </div>
     </main>
 
-    <footer class="site-footer">
-        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
-            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
-            <div class="footer-inline-links">
-                <a href="../help-contact.php#faq">Read FAQ</a>
-                <a href="../help-contact.php#contact">Contact Us</a>
-            </div>
-        </div>
-    </footer>
+<?php require __DIR__ . '/footer.php'; ?>
 
     <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
     <script src="../js/owner-actions.js"></script>

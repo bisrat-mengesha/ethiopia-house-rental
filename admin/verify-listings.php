@@ -9,31 +9,11 @@
     <link rel="stylesheet" href="../css/components.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg site-navbar py-3">
-            <div class="container">
-                <a class="site-brand" href="../index.php">Ethiopia House Rental</a>
-
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNavbar" aria-controls="adminNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse" id="adminNavbar">
-                    <ul class="navbar-nav ms-auto gap-1 mt-2 mt-lg-0">
-                        <li class="nav-item"><a class="nav-link" href="admin-dashboard.html">Dashboard</a></li>
-                        <li class="nav-item"><a class="nav-link" href="manage-users.html">Manage Users</a></li>
-                        <li class="nav-item"><a class="nav-link active" href="verify-listings.html">Verify Listings</a></li>
-                        <li class="nav-item"><a class="nav-link" href="view-reports.html">Reports</a></li>
-                        <li class="nav-item"><a class="nav-link" href="../signin.php">Sign Out</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
+<?php require __DIR__ . '/header.php'; ?>
 
     <main class="py-4 py-md-5">
         <div class="container">
-            <a class="d-inline-block mb-3" href="admin-dashboard.html">&larr; Back to dashboard</a>
+            <a class="d-inline-block mb-3" href="admin-dashboard.php">&larr; Back to dashboard</a>
             <h1 class="h3 fw-bold mb-1">House Listing Verification</h1>
             <p class="muted-text mb-4">Review property information and check submitted listings before approval.</p>
 
@@ -200,12 +180,7 @@
         </div>
     </main>
 
-    <footer class="site-footer">
-        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
-            <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
-            <p class="mb-0">House Rental Management System - Admin Section</p>
-        </div>
-    </footer>
+<?php require __DIR__ . '/footer.php'; ?>
 
     <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
