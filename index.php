@@ -9,50 +9,7 @@
     <link rel="stylesheet" href="css/property-listings.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg site-navbar py-3">
-            <div class="container">
-                <a class="site-brand" href="index.html">Ethiopia House Rental</a>
-
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse" id="mainNavbar">
-                    <ul class="nav category-tabs mx-lg-auto my-2 my-lg-0">
-                        <li class="nav-item">
-                            <button type="button" class="nav-link active" data-category="All" aria-pressed="true">All</button>
-                        </li>
-                        <li class="nav-item">
-                            <button type="button" class="nav-link" data-category="Apartment" aria-pressed="false">Apartment</button>
-                        </li>
-                        <li class="nav-item">
-                            <button type="button" class="nav-link" data-category="Room" aria-pressed="false">Room</button>
-                        </li>
-                        <li class="nav-item">
-                            <button type="button" class="nav-link" data-category="House" aria-pressed="false">House</button>
-                        </li>
-                        <li class="nav-item">
-                            <button type="button" class="nav-link" data-category="Villa" aria-pressed="false">Villa</button>
-                        </li>
-                    </ul>
-
-                    <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
-                        <a class="nav-register-button" href="register.html">Register</a>
-                        <div class="dropdown">
-                            <button class="nav-menu-toggle dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Menu
-                            </button>
-                            <ul class="dropdown-menu dropdown-menu-end">
-                                <li><a class="dropdown-item" href="signin.html">Log In</a></li>
-                                <li><a class="dropdown-item" href="help-contact.html#contact">Help &amp; Contact</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </nav>
-    </header>
+<?php $page = 'index'; require __DIR__ . '/header.php'; ?>
 
     <main class="py-4">
         <div class="container">
@@ -215,38 +172,7 @@
         </div>
     </main>
 
-    <footer class="site-footer">
-        <div class="container">
-            <div class="row g-4 pb-4 border-bottom">
-                <div class="col-12 col-md-4">
-                    <h3 class="site-footer-heading">Support</h3>
-                    <ul class="footer-link-list">
-                        <li><a href="help-contact.html">Help &amp; Contact</a></li>
-                        <li><a href="terms-of-use.html">Terms of Use</a></li>
-                    </ul>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <h3 class="site-footer-heading">For Owners</h3>
-                    <ul class="footer-link-list">
-                        <li><a href="owner-registration.html">Owner Registration</a></li>
-                    </ul>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <h3 class="site-footer-heading">For Tenants</h3>
-                    <ul class="footer-link-list">
-                        <li><a href="index.html">Browse Houses</a></li>
-                        <li><a href="tenant-registration.html">Tenant Registration</a></li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="pt-3 text-center text-sm-start">
-                <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
-            </div>
-        </div>
-    </footer>
+<?php require __DIR__ . '/footer.php'; ?>
 
     <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/house-search.js"></script>

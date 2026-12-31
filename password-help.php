@@ -9,29 +9,7 @@
     <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg site-navbar py-3">
-            <div class="container">
-                <a class="site-brand" href="index.html">Ethiopia House Rental</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="mainNavbar">
-                    <div class="d-flex align-items-center gap-2 ms-auto mt-2 mt-lg-0">
-                        <a class="nav-link" href="index.html">Home</a>
-                        <a class="nav-register-button" href="register.html">Register</a>
-                        <div class="dropdown">
-                            <button class="nav-menu-toggle dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Menu</button>
-                            <ul class="dropdown-menu dropdown-menu-end">
-                                <li><a class="dropdown-item" href="signin.html">Log In</a></li>
-                                <li><a class="dropdown-item" href="help-contact.html">Help &amp; Contact</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </nav>
-    </header>
+<?php $page = 'password-help'; require __DIR__ . '/header.php'; ?>
 
     <main class="py-5">
         <div class="container">
@@ -57,7 +35,7 @@
                                 <button type="submit" class="btn primary-button">Continue</button>
                             </div>
                         </form>
-                        <p class="mb-0"><a href="signin.html">Back to Sign In</a></p>
+                        <p class="mb-0"><a href="signin.php">Back to Sign In</a></p>
                     </section>
 
                     <section id="change-password" class="tab-pane fade" role="tabpanel" aria-labelledby="change-password-tab" tabindex="0">
@@ -87,31 +65,7 @@
         </div>
     </main>
 
-    <footer class="site-footer">
-        <div class="container">
-            <div class="row g-4 pb-4 border-bottom">
-                <div class="col-12 col-md-4">
-                    <h2 class="site-footer-heading">Support</h2>
-                    <ul class="footer-link-list">
-                        <li><a href="help-contact.html">Help &amp; Contact</a></li>
-                        <li><a href="terms-of-use.html">Terms of Use</a></li>
-                    </ul>
-                </div>
-                <div class="col-12 col-md-4">
-                    <h2 class="site-footer-heading">For Owners</h2>
-                    <ul class="footer-link-list"><li><a href="owner-registration.html">Owner Registration</a></li></ul>
-                </div>
-                <div class="col-12 col-md-4">
-                    <h2 class="site-footer-heading">For Tenants</h2>
-                    <ul class="footer-link-list">
-                        <li><a href="index.html">Browse Houses</a></li>
-                        <li><a href="tenant-registration.html">Tenant Registration</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="pt-3 text-center text-sm-start"><p class="mb-0">&copy; 2026 Ethiopia House Rental</p></div>
-        </div>
-    </footer>
+<?php require __DIR__ . '/footer.php'; ?>
     <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/password-help.js"></script>
 </body>
