@@ -25,7 +25,7 @@
                         <li class="nav-item"><a class="nav-link" href="rental-requests.html">Rental Requests</a></li>
                         <li class="nav-item"><a class="nav-link" href="my-tenants.html">My Tenants</a></li>
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">More</button>
                             <ul class="dropdown-menu dropdown-menu-end">
                                 <li><a class="dropdown-item" href="report-user.html">Report User</a></li>
                                 <li><a class="dropdown-item" href="../help-contact.html#faq">FAQ</a></li>
@@ -120,8 +120,8 @@
                                 <td>12,000</td>
                                 <td><span class="badge text-bg-secondary">Rented</span></td>
                                 <td>
-                                    <button type="button" class="btn outline-button btn-sm me-1">Edit</button>
-                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                    <button type="button" class="btn outline-button btn-sm me-1" data-owner-action="edit">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm" data-owner-action="delete">Delete</button>
                                 </td>
                             </tr>
                             <tr>
@@ -131,8 +131,8 @@
                                 <td>8,000</td>
                                 <td><span class="badge text-bg-success">Available</span></td>
                                 <td>
-                                    <button type="button" class="btn outline-button btn-sm me-1">Edit</button>
-                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                    <button type="button" class="btn outline-button btn-sm me-1" data-owner-action="edit">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm" data-owner-action="delete">Delete</button>
                                 </td>
                             </tr>
                             <tr>
@@ -142,8 +142,8 @@
                                 <td>60,000</td>
                                 <td><span class="badge text-bg-secondary">Rented</span></td>
                                 <td>
-                                    <button type="button" class="btn outline-button btn-sm me-1">Edit</button>
-                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                    <button type="button" class="btn outline-button btn-sm me-1" data-owner-action="edit">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm" data-owner-action="delete">Delete</button>
                                 </td>
                             </tr>
                             <tr>
@@ -153,8 +153,8 @@
                                 <td>35,000</td>
                                 <td><span class="badge text-bg-success">Available</span></td>
                                 <td>
-                                    <button type="button" class="btn outline-button btn-sm me-1">Edit</button>
-                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                    <button type="button" class="btn outline-button btn-sm me-1" data-owner-action="edit">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm" data-owner-action="delete">Delete</button>
                                 </td>
                             </tr>
                             <tr>
@@ -164,8 +164,8 @@
                                 <td>45,000</td>
                                 <td><span class="badge text-bg-success">Available</span></td>
                                 <td>
-                                    <button type="button" class="btn outline-button btn-sm me-1">Edit</button>
-                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                    <button type="button" class="btn outline-button btn-sm me-1" data-owner-action="edit">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm" data-owner-action="delete">Delete</button>
                                 </td>
                             </tr>
                             <tr>
@@ -175,8 +175,8 @@
                                 <td>75,000</td>
                                 <td><span class="badge text-bg-success">Available</span></td>
                                 <td>
-                                    <button type="button" class="btn outline-button btn-sm me-1">Edit</button>
-                                    <button type="button" class="btn btn-outline-danger btn-sm">Delete</button>
+                                    <button type="button" class="btn outline-button btn-sm me-1" data-owner-action="edit">Edit</button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm" data-owner-action="delete">Delete</button>
                                 </td>
                             </tr>
                         </tbody>
@@ -197,5 +197,6 @@
     </footer>
 
     <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/owner-actions.js"></script>
 </body>
 </html>

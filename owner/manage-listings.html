@@ -25,7 +25,7 @@
                         <li class="nav-item"><a class="nav-link" href="rental-requests.html">Rental Requests</a></li>
                         <li class="nav-item"><a class="nav-link" href="my-tenants.html">My Tenants</a></li>
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">More</button>
                             <ul class="dropdown-menu dropdown-menu-end">
                                 <li><a class="dropdown-item" href="report-user.html">Report User</a></li>
                                 <li><a class="dropdown-item" href="../help-contact.html#faq">FAQ</a></li>
@@ -57,32 +57,32 @@
                             <tr>
                                 <td>H-001</td><td>Modern Apartment in Bole</td><td>Apartment</td><td>Bole, Addis Ababa</td><td>12,000</td>
                                 <td><span class="badge text-bg-secondary">Rented</span></td>
-                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                                <td><button type="button" class="btn btn-link p-0" data-owner-action="edit">Edit</button> | <button type="button" class="btn btn-link p-0" data-owner-action="delete">Delete</button></td>
                             </tr>
                             <tr>
                                 <td>H-002</td><td>Single Room in Mekanisa</td><td>Single Room</td><td>Mekanisa, Addis Ababa</td><td>8,000</td>
                                 <td><span class="badge text-bg-success">Available</span></td>
-                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                                <td><button type="button" class="btn btn-link p-0" data-owner-action="edit">Edit</button> | <button type="button" class="btn btn-link p-0" data-owner-action="delete">Delete</button></td>
                             </tr>
                             <tr>
                                 <td>H-003</td><td>Apartment in Piassa</td><td>Apartment</td><td>Piassa, Addis Ababa</td><td>60,000</td>
                                 <td><span class="badge text-bg-secondary">Rented</span></td>
-                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                                <td><button type="button" class="btn btn-link p-0" data-owner-action="edit">Edit</button> | <button type="button" class="btn btn-link p-0" data-owner-action="delete">Delete</button></td>
                             </tr>
                             <tr>
                                 <td>H-004</td><td>Family House in Sarbet</td><td>House</td><td>Sarbet, Addis Ababa</td><td>35,000</td>
                                 <td><span class="badge text-bg-success">Available</span></td>
-                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                                <td><button type="button" class="btn btn-link p-0" data-owner-action="edit">Edit</button> | <button type="button" class="btn btn-link p-0" data-owner-action="delete">Delete</button></td>
                             </tr>
                             <tr>
                                 <td>H-005</td><td>Compound House in CMC</td><td>Compound house</td><td>CMC, Addis Ababa</td><td>45,000</td>
                                 <td><span class="badge text-bg-success">Available</span></td>
-                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                                <td><button type="button" class="btn btn-link p-0" data-owner-action="edit">Edit</button> | <button type="button" class="btn btn-link p-0" data-owner-action="delete">Delete</button></td>
                             </tr>
                             <tr>
                                 <td>H-006</td><td>Modern Villa in Kazanchis</td><td>Villa</td><td>Kazanchis, Addis Ababa</td><td>75,000</td>
                                 <td><span class="badge text-bg-success">Available</span></td>
-                                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+                                <td><button type="button" class="btn btn-link p-0" data-owner-action="edit">Edit</button> | <button type="button" class="btn btn-link p-0" data-owner-action="delete">Delete</button></td>
                             </tr>
                         </tbody>
                     </table>
@@ -104,8 +104,8 @@
                             <option>Room</option>
                             <option>Apartment</option>
                             <option>House</option>
-                            <option value="compound">Compound house</option>
-                            <option value="villa">Villa</option>
+                            <option value="compound house">Compound house</option>
+                            <option value="Villa">Villa</option>
                         </select>
                     </div>
                     <div class="mb-3">
@@ -151,5 +151,6 @@
     </footer>
 
     <script src="../bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/owner-actions.js"></script>
 </body>
 </html>
