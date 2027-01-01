@@ -20,7 +20,7 @@
                             <ul class="dropdown-menu dropdown-menu-end">
                                 <li><a class="dropdown-item<?= $current === 'report-user.php' ? ' active' : '' ?>" href="<?= site_url('owner/report-user.php') ?>">Report User</a></li>
                                 <li><a class="dropdown-item" href="<?= site_url('pages/help-contact.php#faq') ?>">FAQ</a></li>
-                                <li><a class="dropdown-item" href="<?= site_url('pages/terms-of-use.html') ?>">Terms of Use</a></li>
+                                <li><a class="dropdown-item" href="<?= site_url('pages/terms-of-use.php') ?>">Terms of Use</a></li>
                                 <li><a class="dropdown-item" href="<?= site_url('pages/help-contact.php#contact') ?>">Help &amp; Contact</a></li>
                             </ul>
                         </li>

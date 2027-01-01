@@ -37,7 +37,7 @@
 
                 <p class="mb-2">
                     Don't have an account?
-                    <a href="register.html">Create an account</a>.
+                    <a href="register.php">Create an account</a>.
                 </p>
                 <p class="mb-4"><a href="password-help.php#reset-password">Forgot your password?</a></p>
 

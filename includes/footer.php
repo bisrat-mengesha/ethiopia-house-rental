@@ -6,7 +6,7 @@
                     <h3 class="site-footer-heading">Support</h3>
                     <ul class="footer-link-list">
                         <li><a href="<?= site_url('pages/help-contact.php') ?>">Help &amp; Contact</a></li>
-                        <li><a href="<?= site_url('pages/terms-of-use.html') ?>">Terms of Use</a></li>
+                        <li><a href="<?= site_url('pages/terms-of-use.php') ?>">Terms of Use</a></li>
                     </ul>
                 </div>
 

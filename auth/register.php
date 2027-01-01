@@ -9,33 +9,7 @@
     <link rel="stylesheet" href="../assets/css/components.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg site-navbar py-3">
-            <div class="container">
-                <a class="site-brand" href="../index.php">Ethiopia House Rental</a>
-
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse" id="mainNavbar">
-                    <div class="d-flex align-items-center gap-2 ms-auto mt-2 mt-lg-0">
-                        <a class="nav-link" href="../index.php">Home</a>
-                        <a class="nav-register-button" href="register.html">Register</a>
-                        <div class="dropdown">
-                            <button class="nav-menu-toggle dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Menu
-                            </button>
-                            <ul class="dropdown-menu dropdown-menu-end">
-                                <li><a class="dropdown-item" href="signin.php">Log In</a></li>
-                                <li><a class="dropdown-item" href="../pages/help-contact.php#contact">Help &amp; Contact</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </nav>
-    </header>
+<?php $page = 'register'; require __DIR__ . '/../includes/header.php'; ?>
 
     <main class="py-5">
         <div class="container">
@@ -99,38 +73,7 @@
         </div>
     </main>
 
-    <footer class="site-footer">
-        <div class="container">
-            <div class="row g-4 pb-4 border-bottom">
-                <div class="col-12 col-md-4">
-                    <h3 class="site-footer-heading">Support</h3>
-                    <ul class="footer-link-list">
-                        <li><a href="../pages/help-contact.php">Help &amp; Contact</a></li>
-                        <li><a href="../pages/terms-of-use.html">Terms of Use</a></li>
-                    </ul>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <h3 class="site-footer-heading">For Owners</h3>
-                    <ul class="footer-link-list">
-                        <li><a href="owner-registration.php">Owner Registration</a></li>
-                    </ul>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <h3 class="site-footer-heading">For Tenants</h3>
-                    <ul class="footer-link-list">
-                        <li><a href="../index.php">Browse Houses</a></li>
-                        <li><a href="tenant-registration.php">Tenant Registration</a></li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="pt-3 text-center text-sm-start">
-                <p class="mb-0">&copy; 2026 Ethiopia House Rental</p>
-            </div>
-        </div>
-    </footer>
+<?php require __DIR__ . '/../includes/footer.php'; ?>
 
     <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>

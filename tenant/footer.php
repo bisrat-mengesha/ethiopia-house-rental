@@ -5,7 +5,7 @@
             <div class="footer-inline-links">
                 <a href="<?= site_url('pages/help-contact.php#contact') ?>">Contact us</a>
                 <a href="<?= site_url('pages/help-contact.php#faq') ?>">FAQ</a>
-                <a href="<?= site_url('pages/terms-of-use.html') ?>">Terms of use</a>
+                <a href="<?= site_url('pages/terms-of-use.php') ?>">Terms of use</a>
             </div>
         </div>
     </footer>
