@@ -38,14 +38,8 @@
                             </tr>
                             <tr>
                                 <td>R-103</td><td>Marta Tesfaye</td><td>H-002</td><td>2026-11-15</td>
-                                <td><span class="badge text-bg-warning">Pending</span></td>
-                                <td>
-                                    <form action="#" method="post" class="d-flex gap-2">
-                                        <input type="hidden" name="request_id" value="R-103">
-                                        <button type="submit" name="action" value="approve" class="btn primary-button btn-sm">Approve</button>
-                                        <button type="submit" name="action" value="reject" class="btn btn-outline-danger btn-sm">Reject</button>
-                                    </form>
-                                </td>
+                                <td><span class="badge text-bg-secondary">Blocked - user suspended</span></td>
+                                <td>&mdash;</td>
                             </tr>
                         </tbody>
                     </table>

@@ -1,3 +1,11 @@
+<?php
+$reports = require __DIR__ . '/../includes/report-data.php';
+$pendingComplaints = count(array_filter($reports['users'], function ($report) {
+    return $report[6] !== 'Resolved';
+})) + count(array_filter($reports['houses'], function ($report) {
+    return $report[5] !== 'Resolved';
+}));
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -54,7 +62,7 @@
                     <div class="col-6 col-md-4 col-lg-2">
                         <div class="summary-card text-center">
                             <p class="muted-text small mb-1">Pending Complaints</p>
-                            <p class="h4 fw-bold mb-0">5</p>
+                            <p class="h4 fw-bold mb-0"><?= htmlspecialchars((string) $pendingComplaints, ENT_QUOTES, 'UTF-8') ?></p>
                         </div>
                     </div>
                 </div>
@@ -78,7 +86,7 @@
                     <div class="col-12 col-md-4">
                         <a class="summary-card d-block h-100 text-decoration-none" href="view-reports.php">
                             <h3 class="h6 fw-bold">System Reports</h3>
-                            <p class="muted-text mb-0">Review users, listings, rental requests, and payments.</p>
+                            <p class="muted-text mb-0">Review users, listings, rental requests, and complaints.</p>
                         </a>
                     </div>
                 </div>

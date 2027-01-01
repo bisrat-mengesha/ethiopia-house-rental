@@ -123,12 +123,12 @@
                 <div class="row row-cols-2 row-cols-md-3 g-4">
                     <?php
                     $houseItems = [
-                        ['2', 'house-details/house-detail.php', 'assets/images/MyHouse1.png', 'Apartment in Bole, Addis Ababa', 'Bole, Addis Ababa', 'Apartment', '12,000 ETB/month'],
-                        ['1', 'house-details/house-detail-2.php', 'assets/images/MyHouse2.png', 'Single room in Mekanisa, Addis Ababa', 'Mekanisa, Addis Ababa', 'Single Room', '8,000 ETB/month'],
-                        ['3', 'house-details/house-detail-3.php', 'assets/images/MyHouse3.png', 'Apartment in Piassa, Addis Ababa', 'Piassa, Addis Ababa', 'Apartment', '60,000 ETB/month'],
-                        ['3', 'house-details/house-detail-4.php', 'assets/images/MyHouse4.png', 'Family house in Sarbet, Addis Ababa', 'Sarbet, Addis Ababa', 'House', '35,000 ETB/month'],
-                        ['3', 'house-details/house-detail-5.php', 'assets/images/MyHouse5.png', 'Compound house in CMC, Addis Ababa', 'CMC, Addis Ababa', 'Compound house', '45,000 ETB/month'],
-                        ['4', 'house-details/house-detail-6.php', 'assets/images/MyHouse6.png', 'Modern villa in Kazanchis, Addis Ababa', 'Kazanchis, Addis Ababa', 'Villa', '75,000 ETB/month'],
+                        ['2', 'house-details/house-detail.php', 'assets/images/MyHouse1.png', 'Apartment in Bole, Addis Ababa', 'Bole, Addis Ababa', 'Apartment', '12,000 ETB/month', 'Rented'],
+                        ['1', 'house-details/house-detail-2.php', 'assets/images/MyHouse2.png', 'Single room in Mekanisa, Addis Ababa', 'Mekanisa, Addis Ababa', 'Single Room', '8,000 ETB/month', 'Available'],
+                        ['3', 'house-details/house-detail-3.php', 'assets/images/MyHouse3.png', 'Apartment in Piassa, Addis Ababa', 'Piassa, Addis Ababa', 'Apartment', '60,000 ETB/month', 'Rented'],
+                        ['3', 'house-details/house-detail-4.php', 'assets/images/MyHouse4.png', 'Family house in Sarbet, Addis Ababa', 'Sarbet, Addis Ababa', 'House', '35,000 ETB/month', 'Available'],
+                        ['3', 'house-details/house-detail-5.php', 'assets/images/MyHouse5.png', 'Compound house in CMC, Addis Ababa', 'CMC, Addis Ababa', 'Compound house', '45,000 ETB/month', 'Available'],
+                        ['4', 'house-details/house-detail-6.php', 'assets/images/MyHouse6.png', 'Modern villa in Kazanchis, Addis Ababa', 'Kazanchis, Addis Ababa', 'Villa', '75,000 ETB/month', 'Available'],
                     ];
                     ?>
                     <?php foreach ($houseItems as $house): ?>
@@ -138,6 +138,9 @@
                                 <p class="square-house-title"><?= htmlspecialchars($house[4], ENT_QUOTES, 'UTF-8') ?></p>
                                 <p class="square-house-type"><?= htmlspecialchars($house[5], ENT_QUOTES, 'UTF-8') ?></p>
                                 <p class="square-house-price"><?= htmlspecialchars($house[6], ENT_QUOTES, 'UTF-8') ?></p>
+                                <?php if ($house[7] === 'Rented'): ?>
+                                    <span class="badge text-bg-secondary">Rented</span>
+                                <?php endif; ?>
                             </a>
                         </div>
                     <?php endforeach; ?>

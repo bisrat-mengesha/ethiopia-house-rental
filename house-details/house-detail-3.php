@@ -51,29 +51,7 @@
 
                 <div class="col-12 col-lg-5">
                     <section class="request-box">
-                        <h2 class="h4 fw-bold mb-1">Interested in this house?</h2>
-                        <p class="muted-text mb-4">Send a request or ask the owner a question before applying.</p>
-
-                        <form action="#" method="post">
-                            <div class="mb-3">
-                                <label class="field-label" for="full-name">Full name:</label>
-                                <input class="form-control" type="text" id="full-name" name="name" required>
-                            </div>
-
-                            <div class="mb-3">
-                                <label class="field-label" for="phone">Phone number:</label>
-                                <input class="form-control" type="tel" id="phone" name="phone" required>
-                            </div>
-
-                            <div class="mb-3">
-                                <label class="field-label" for="move-date">Preferred move-in date:</label>
-                                <input class="form-control" type="date" id="move-date" name="move_date">
-                            </div>
-
-                            <div class="d-grid">
-                                <button type="submit" class="btn primary-button">Send Request</button>
-                            </div>
-                        </form>
+                        <p class="mb-0">This house is currently rented.</p>
                     </section>
                 </div>
             </div>
