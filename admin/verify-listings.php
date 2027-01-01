@@ -61,60 +61,27 @@
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr>
-                                    <td>H-001</td>
-                                    <td>Apartment</td>
-                                    <td>Dereje Kebede</td>
-                                    <td>Bole, Addis Ababa</td>
-                                    <td>12,000 ETB</td>
-                                    <td>2</td>
-                                    <td><span class="badge text-bg-success">Approved</span></td>
-                                </tr>
-                                <tr>
-                                    <td>H-002</td>
-                                    <td>Single Room</td>
-                                    <td>Dereje Kebede</td>
-                                    <td>Mekanisa, Addis Ababa</td>
-                                    <td>8,000 ETB</td>
-                                    <td>1</td>
-                                    <td><span class="badge text-bg-success">Approved</span></td>
-                                </tr>
-                                <tr>
-                                    <td>H-003</td>
-                                    <td>Apartment</td>
-                                    <td>Dereje Kebede</td>
-                                    <td>Piassa, Addis Ababa</td>
-                                    <td>60,000 ETB</td>
-                                    <td>3</td>
-                                    <td><span class="badge text-bg-success">Approved</span></td>
-                                </tr>
-                                <tr>
-                                    <td>H-004</td>
-                                    <td>House</td>
-                                    <td>Dereje Kebede</td>
-                                    <td>Sarbet, Addis Ababa</td>
-                                    <td>35,000 ETB</td>
-                                    <td>3</td>
-                                    <td><span class="badge text-bg-success">Approved</span></td>
-                                </tr>
-                                <tr>
-                                    <td>H-005</td>
-                                    <td>Compound house</td>
-                                    <td>Dereje Kebede</td>
-                                    <td>CMC, Addis Ababa</td>
-                                    <td>45,000 ETB</td>
-                                    <td>3</td>
-                                    <td><span class="badge text-bg-success">Approved</span></td>
-                                </tr>
-                                <tr>
-                                    <td>H-006</td>
-                                    <td>Villa</td>
-                                    <td>Dereje Kebede</td>
-                                    <td>Kazanchis, Addis Ababa</td>
-                                    <td>75,000 ETB</td>
-                                    <td>4</td>
-                                    <td><span class="badge text-bg-success">Approved</span></td>
-                                </tr>
+                                <?php
+                                $listingItems = [
+                                    ['H-001', 'Apartment', 'Dereje Kebede', 'Bole, Addis Ababa', '12,000 ETB', '2', 'badge text-bg-success', 'Approved'],
+                                    ['H-002', 'Single Room', 'Dereje Kebede', 'Mekanisa, Addis Ababa', '8,000 ETB', '1', 'badge text-bg-success', 'Approved'],
+                                    ['H-003', 'Apartment', 'Dereje Kebede', 'Piassa, Addis Ababa', '60,000 ETB', '3', 'badge text-bg-success', 'Approved'],
+                                    ['H-004', 'House', 'Dereje Kebede', 'Sarbet, Addis Ababa', '35,000 ETB', '3', 'badge text-bg-success', 'Approved'],
+                                    ['H-005', 'Compound house', 'Dereje Kebede', 'CMC, Addis Ababa', '45,000 ETB', '3', 'badge text-bg-success', 'Approved'],
+                                    ['H-006', 'Villa', 'Dereje Kebede', 'Kazanchis, Addis Ababa', '75,000 ETB', '4', 'badge text-bg-success', 'Approved'],
+                                ];
+                                ?>
+                                <?php foreach ($listingItems as $listing): ?>
+                                    <tr>
+                                        <td><?= htmlspecialchars($listing[0], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($listing[1], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($listing[2], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($listing[3], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($listing[4], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($listing[5], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><span class="<?= htmlspecialchars($listing[6], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($listing[7], ENT_QUOTES, 'UTF-8') ?></span></td>
+                                    </tr>
+                                <?php endforeach; ?>
                             </tbody>
                         </table>
                     </div>

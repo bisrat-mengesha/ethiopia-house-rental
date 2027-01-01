@@ -23,24 +23,31 @@
                                 <input id="search-area" class="form-control" type="text" name="area" list="ethiopia-locations"
                                        placeholder="Bole, Hawassa, Bahir Dar, Adama">
                                 <datalist id="ethiopia-locations">
-                                    <option value="Addis Ababa - Bole">
-                                    <option value="Addis Ababa - Kazanchis">
-                                    <option value="Addis Ababa - CMC">
-                                    <option value="Addis Ababa - Sarbet">
-                                    <option value="Addis Ababa - Piassa">
-                                    <option value="Addis Ababa - Summit">
-                                    <option value="Addis Ababa - Yeka">
-                                    <option value="Addis Ababa - Megenagna">
-                                    <option value="Hawassa">
-                                    <option value="Bahir Dar">
-                                    <option value="Adama (Nazret)">
-                                    <option value="Dire Dawa">
-                                    <option value="Mekelle">
-                                    <option value="Gondar">
-                                    <option value="Bishoftu (Debre Zeyit)">
-                                    <option value="Jimma">
-                                    <option value="Jigjiga">
-                                    <option value="Dessie">
+                                    <?php
+                                    $optionItems = [
+                                        ['Addis Ababa - Bole', ''],
+                                        ['Addis Ababa - Kazanchis', ''],
+                                        ['Addis Ababa - CMC', ''],
+                                        ['Addis Ababa - Sarbet', ''],
+                                        ['Addis Ababa - Piassa', ''],
+                                        ['Addis Ababa - Summit', ''],
+                                        ['Addis Ababa - Yeka', ''],
+                                        ['Addis Ababa - Megenagna', ''],
+                                        ['Hawassa', ''],
+                                        ['Bahir Dar', ''],
+                                        ['Adama (Nazret)', ''],
+                                        ['Dire Dawa', ''],
+                                        ['Mekelle', ''],
+                                        ['Gondar', ''],
+                                        ['Bishoftu (Debre Zeyit)', ''],
+                                        ['Jimma', ''],
+                                        ['Jigjiga', ''],
+                                        ['Dessie', ''],
+                                    ];
+                                    ?>
+                                    <?php foreach ($optionItems as $option): ?>
+                                        <option value="<?= htmlspecialchars($option[0], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($option[1], ENT_QUOTES, 'UTF-8') ?>
+                                    <?php endforeach; ?>
                                 </datalist>
                             </div>
 
@@ -114,59 +121,26 @@
                     <button type="button" class="btn outline-button btn-sm ms-2" id="clear-search">Clear search</button>
                 </div>
                 <div class="row row-cols-2 row-cols-md-3 g-4">
-                    <div class="col" data-bedrooms="2">
-                        <a class="square-house-card details-link" href="house-details/house-detail.php">
-                            <img src="assets/images/MyHouse1.png" alt="Apartment in Bole, Addis Ababa" class="square-house-img">
-                            <p class="square-house-title">Bole, Addis Ababa</p>
-                            <p class="square-house-type">Apartment</p>
-                            <p class="square-house-price">12,000 ETB/month</p>
-                        </a>
-                    </div>
-
-                    <div class="col" data-bedrooms="1">
-                        <a class="square-house-card details-link" href="house-details/house-detail-2.php">
-                            <img src="assets/images/MyHouse2.png" alt="Single room in Mekanisa, Addis Ababa" class="square-house-img">
-                            <p class="square-house-title">Mekanisa, Addis Ababa</p>
-                            <p class="square-house-type">Single Room</p>
-                            <p class="square-house-price">8,000 ETB/month</p>
-                        </a>
-                    </div>
-
-                    <div class="col" data-bedrooms="3">
-                        <a class="square-house-card details-link" href="house-details/house-detail-3.php">
-                            <img src="assets/images/MyHouse3.png" alt="Apartment in Piassa, Addis Ababa" class="square-house-img">
-                            <p class="square-house-title">Piassa, Addis Ababa</p>
-                            <p class="square-house-type">Apartment</p>
-                            <p class="square-house-price">60,000 ETB/month</p>
-                        </a>
-                    </div>
-
-                    <div class="col" data-bedrooms="3">
-                        <a class="square-house-card details-link" href="house-details/house-detail-4.php">
-                            <img src="assets/images/MyHouse4.png" alt="Family house in Sarbet, Addis Ababa" class="square-house-img">
-                            <p class="square-house-title">Sarbet, Addis Ababa</p>
-                            <p class="square-house-type">House</p>
-                            <p class="square-house-price">35,000 ETB/month</p>
-                        </a>
-                    </div>
-
-                    <div class="col" data-bedrooms="3">
-                        <a class="square-house-card details-link" href="house-details/house-detail-5.php">
-                            <img src="assets/images/MyHouse5.png" alt="Compound house in CMC, Addis Ababa" class="square-house-img">
-                            <p class="square-house-title">CMC, Addis Ababa</p>
-                            <p class="square-house-type">Compound house</p>
-                            <p class="square-house-price">45,000 ETB/month</p>
-                        </a>
-                    </div>
-
-                    <div class="col" data-bedrooms="4">
-                        <a class="square-house-card details-link" href="house-details/house-detail-6.php">
-                            <img src="assets/images/MyHouse6.png" alt="Modern villa in Kazanchis, Addis Ababa" class="square-house-img">
-                            <p class="square-house-title">Kazanchis, Addis Ababa</p>
-                            <p class="square-house-type">Villa</p>
-                            <p class="square-house-price">75,000 ETB/month</p>
-                        </a>
-                    </div>
+                    <?php
+                    $houseItems = [
+                        ['2', 'house-details/house-detail.php', 'assets/images/MyHouse1.png', 'Apartment in Bole, Addis Ababa', 'Bole, Addis Ababa', 'Apartment', '12,000 ETB/month'],
+                        ['1', 'house-details/house-detail-2.php', 'assets/images/MyHouse2.png', 'Single room in Mekanisa, Addis Ababa', 'Mekanisa, Addis Ababa', 'Single Room', '8,000 ETB/month'],
+                        ['3', 'house-details/house-detail-3.php', 'assets/images/MyHouse3.png', 'Apartment in Piassa, Addis Ababa', 'Piassa, Addis Ababa', 'Apartment', '60,000 ETB/month'],
+                        ['3', 'house-details/house-detail-4.php', 'assets/images/MyHouse4.png', 'Family house in Sarbet, Addis Ababa', 'Sarbet, Addis Ababa', 'House', '35,000 ETB/month'],
+                        ['3', 'house-details/house-detail-5.php', 'assets/images/MyHouse5.png', 'Compound house in CMC, Addis Ababa', 'CMC, Addis Ababa', 'Compound house', '45,000 ETB/month'],
+                        ['4', 'house-details/house-detail-6.php', 'assets/images/MyHouse6.png', 'Modern villa in Kazanchis, Addis Ababa', 'Kazanchis, Addis Ababa', 'Villa', '75,000 ETB/month'],
+                    ];
+                    ?>
+                    <?php foreach ($houseItems as $house): ?>
+                        <div class="col" data-bedrooms="<?= htmlspecialchars($house[0], ENT_QUOTES, 'UTF-8') ?>">
+                            <a class="square-house-card details-link" href="<?= htmlspecialchars($house[1], ENT_QUOTES, 'UTF-8') ?>">
+                                <img src="<?= htmlspecialchars($house[2], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($house[3], ENT_QUOTES, 'UTF-8') ?>" class="square-house-img">
+                                <p class="square-house-title"><?= htmlspecialchars($house[4], ENT_QUOTES, 'UTF-8') ?></p>
+                                <p class="square-house-type"><?= htmlspecialchars($house[5], ENT_QUOTES, 'UTF-8') ?></p>
+                                <p class="square-house-price"><?= htmlspecialchars($house[6], ENT_QUOTES, 'UTF-8') ?></p>
+                            </a>
+                        </div>
+                    <?php endforeach; ?>
                 </div>
             </section>
         </div>

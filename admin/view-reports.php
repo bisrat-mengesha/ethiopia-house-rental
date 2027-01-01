@@ -148,39 +148,26 @@
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr>
-                                    <td>R-001</td>
-                                    <td>Abebe Kebede</td>
-                                    <td>Dawit Bekele</td>
-                                    <td>Inappropriate behavior</td>
-                                    <td>2026-10-15</td>
-                                    <td>
-                                        <span class="badge text-bg-warning me-2">Pending</span>
-                                        <input class="btn primary-button btn-sm" type="button" name="status" value="Verify">
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>R-002</td>
-                                    <td>Hana Tesfaye</td>
-                                    <td>Selamawit Mekonnen</td>
-                                    <td>Property damage</td>
-                                    <td>2026-10-20</td>
-                                    <td>
-                                        <span class="badge text-bg-warning me-2">Pending</span>
-                                        <input class="btn primary-button btn-sm" type="button" name="status" value="Verify">
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>R-003</td>
-                                    <td>Meron Alemu</td>
-                                    <td>Addis Realty Group</td>
-                                    <td>Use of a fake photo</td>
-                                    <td>2026-10-25</td>
-                                    <td>
-                                        <span class="badge text-bg-success me-2">Resolved</span>
-                                        <input class="btn outline-button btn-sm" type="button" name="status" value="view decision">
-                                    </td>
-                                </tr>
+                                <?php
+                                $reportItems = [
+                                    ['R-001', 'Abebe Kebede', 'Dawit Bekele', 'Inappropriate behavior', '2026-10-15', 'badge text-bg-warning me-2', 'Pending', 'btn primary-button btn-sm', 'Verify'],
+                                    ['R-002', 'Hana Tesfaye', 'Selamawit Mekonnen', 'Property damage', '2026-10-20', 'badge text-bg-warning me-2', 'Pending', 'btn primary-button btn-sm', 'Verify'],
+                                    ['R-003', 'Meron Alemu', 'Addis Realty Group', 'Use of a fake photo', '2026-10-25', 'badge text-bg-success me-2', 'Resolved', 'btn outline-button btn-sm', 'view decision'],
+                                ];
+                                ?>
+                                <?php foreach ($reportItems as $report): ?>
+                                    <tr>
+                                        <td><?= htmlspecialchars($report[0], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($report[1], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($report[2], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($report[3], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($report[4], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td>
+                                            <span class="<?= htmlspecialchars($report[5], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($report[6], ENT_QUOTES, 'UTF-8') ?></span>
+                                            <input class="<?= htmlspecialchars($report[7], ENT_QUOTES, 'UTF-8') ?>" type="button" name="status" value="<?= htmlspecialchars($report[8], ENT_QUOTES, 'UTF-8') ?>">
+                                        </td>
+                                    </tr>
+                                <?php endforeach; ?>
                             </tbody>
                         </table>
                     </div>
@@ -203,20 +190,21 @@
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr>
-                                    <td>R001</td>
-                                    <td>H-001</td>
-                                    <td>Tenant U002</td>
-                                    <td>Incorrect property information</td>
-                                    <td><span class="badge text-bg-warning">Pending Review</span></td>
-                                </tr>
-                                <tr>
-                                    <td>R002</td>
-                                    <td>H-003</td>
-                                    <td>Tenant U003</td>
-                                    <td>Suspected fake listing</td>
-                                    <td><span class="badge text-bg-secondary">Under Review</span></td>
-                                </tr>
+                                <?php
+                                $reportItems = [
+                                    ['R001', 'H-001', 'Tenant U002', 'Incorrect property information', 'badge text-bg-warning', 'Pending Review'],
+                                    ['R002', 'H-003', 'Tenant U003', 'Suspected fake listing', 'badge text-bg-secondary', 'Under Review'],
+                                ];
+                                ?>
+                                <?php foreach ($reportItems as $report): ?>
+                                    <tr>
+                                        <td><?= htmlspecialchars($report[0], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($report[1], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($report[2], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><?= htmlspecialchars($report[3], ENT_QUOTES, 'UTF-8') ?></td>
+                                        <td><span class="<?= htmlspecialchars($report[4], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($report[5], ENT_QUOTES, 'UTF-8') ?></span></td>
+                                    </tr>
+                                <?php endforeach; ?>
                             </tbody>
                         </table>
                     </div>

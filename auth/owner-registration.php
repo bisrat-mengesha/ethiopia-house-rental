@@ -27,26 +27,22 @@
                         <legend class="h5 fw-bold border-bottom pb-2 mb-3">Owner Category</legend>
                         <p class="muted-text mb-2">Select the category that best describes you:</p>
 
-                        <div class="form-check mb-2">
-                            <input id="owner-type-individual" class="form-check-input" type="radio" name="owner_type" value="individual" checked>
-                            <label class="form-check-label" for="owner-type-individual">
-                                <strong>Individual Homeowner</strong> — Single private property owner
-                            </label>
-                        </div>
-
-                        <div class="form-check mb-2">
-                            <input id="owner-type-group" class="form-check-input" type="radio" name="owner_type" value="group">
-                            <label class="form-check-label" for="owner-type-group">
-                                <strong>Family or Joint Owners</strong> — Shared or family property
-                            </label>
-                        </div>
-
-                        <div class="form-check mb-0">
-                            <input id="owner-type-company" class="form-check-input" type="radio" name="owner_type" value="company">
-                            <label class="form-check-label" for="owner-type-company">
-                                <strong>Organization or Real Estate Agency</strong> — Registered business
-                            </label>
-                        </div>
+                        <?php
+                        $ownerTypeItems = [
+                            ['owner-type-individual', 'individual', 'Individual Homeowner', 'Single private property owner'],
+                            ['owner-type-group', 'group', 'Family or Joint Owners', 'Shared or family property'],
+                            ['owner-type-company', 'company', 'Organization or Real Estate Agency', 'Registered business'],
+                        ];
+                        ?>
+                        <?php foreach ($ownerTypeItems as $ownerType): ?>
+                            <?php $firstOwnerType = $ownerType[1] === 'individual'; $lastOwnerType = $ownerType[1] === 'company'; ?>
+                            <div class="form-check <?= $lastOwnerType ? 'mb-0' : 'mb-2' ?>">
+                                <input id="<?= htmlspecialchars($ownerType[0], ENT_QUOTES, 'UTF-8') ?>" class="form-check-input" type="radio" name="owner_type" value="<?= htmlspecialchars($ownerType[1], ENT_QUOTES, 'UTF-8') ?>"<?= $firstOwnerType ? ' checked' : '' ?>>
+                                <label class="form-check-label" for="<?= htmlspecialchars($ownerType[0], ENT_QUOTES, 'UTF-8') ?>">
+                                    <strong><?= htmlspecialchars($ownerType[2], ENT_QUOTES, 'UTF-8') ?></strong> — <?= htmlspecialchars($ownerType[3], ENT_QUOTES, 'UTF-8') ?>
+                                </label>
+                            </div>
+                        <?php endforeach; ?>
                     </fieldset>
 
                     <fieldset class="mb-4">
@@ -124,20 +120,20 @@
                         <div class="mb-0">
                             <label class="field-label" for="owner-city">City or regional state:</label>
                             <select id="owner-city" class="form-select" name="city">
-                                <option>Addis Ababa</option>
-                                <option>Dire Dawa</option>
-                                <option>Oromia</option>
-                                <option>Amhara</option>
-                                <option>Sidama</option>
-                                <option>Tigray</option>
-                                <option>Somali</option>
-                                <option>South Ethiopia</option>
-                                <option>Central Ethiopia</option>
-                                <option>Southwest Ethiopia</option>
-                                <option>Harari</option>
-                                <option>Afar</option>
-                                <option>Benishangul-Gumuz</option>
-                                <option>Gambella</option>
+                                <?php
+                                $cityItems = [
+                                'Addis Ababa', 'Dire Dawa',
+                                'Oromia', 'Amhara',
+                                'Sidama', 'Tigray',
+                                'Somali', 'South Ethiopia',
+                                'Central Ethiopia', 'Southwest Ethiopia',
+                                'Harari', 'Afar',
+                                'Benishangul-Gumuz', 'Gambella',
+                            ];
+                                ?>
+                                <?php foreach ($cityItems as $city): ?>
+                                    <option><?= htmlspecialchars($city, ENT_QUOTES, 'UTF-8') ?></option>
+                                <?php endforeach; ?>
                             </select>
                         </div>
                     </fieldset>
